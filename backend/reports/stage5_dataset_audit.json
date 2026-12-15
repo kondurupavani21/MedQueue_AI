@@ -1,0 +1,49 @@
+{
+  "encounter_rows": 80000,
+  "encounter_unique_patient_ids": 80000,
+  "duplicate_encounter_patient_ids": 0,
+  "history_rows": 100000,
+  "history_unique_patient_ids": 100000,
+  "duplicate_history_ids": 0,
+  "encounter_ids_missing_history": 0,
+  "history_ids_not_in_encounters": 20000,
+  "label_counts": {
+    "1": 3222,
+    "2": 13439,
+    "3": 28921,
+    "4": 23020,
+    "5": 11398
+  },
+  "missingness_top20": {
+    "mean_arterial_pressure": 4146,
+    "pulse_pressure": 4146,
+    "systolic_bp": 4146,
+    "shock_index": 4146,
+    "diastolic_bp": 4146,
+    "respiratory_rate": 3067,
+    "temperature_c": 574,
+    "patient_id": 0,
+    "arrival_season": 0,
+    "arrival_month": 0,
+    "arrival_day": 0,
+    "arrival_hour": 0,
+    "arrival_mode": 0,
+    "triage_nurse_id": 0,
+    "site_id": 0,
+    "shift": 0,
+    "pain_location": 0,
+    "transport_origin": 0,
+    "mental_status_triage": 0,
+    "age": 0
+  },
+  "excluded_future_outcome_features": [
+    "disposition",
+    "ed_los_hours"
+  ],
+  "limitations": [
+    "Dataset is ED triage acuity, not OPD-validated labels.",
+    "Unique patient IDs in encounter data allow stratified split to be patient-disjoint for the sampled rows, verified in loader.",
+    "History file has 20,000 IDs not represented in encounter file; no encounter IDs are missing history.",
+    "Historical record timing/provenance is not documented in supplied CSV and needs review."
+  ]
+}

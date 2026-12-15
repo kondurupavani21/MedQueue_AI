@@ -1,0 +1,407 @@
+{
+  "title": "Stage 7 Test Error Analysis",
+  "basis": "Stage 6 tuned finalist holdout test confusion matrices and reported metrics",
+  "classes": "Acuity 1-5; rows true labels, columns predictions",
+  "findings": [
+    "Across the four finalists, most high-urgency errors occur between Acuity 2 and 3; Acuity 1 errors mostly map to Acuity 2.",
+    "Acuity 3 and 4 are commonly confused, with Acuity 4 predicted as Acuity 3 or 5. This is a main source of multiclass error.",
+    "Acuity 5 is sometimes predicted as Acuity 4, and a small number as Acuity 3.",
+    "Model B XGBoost is best on reported test Macro F1 among finalists, while B Random Forest has higher combined high-urgency recall in the Stage 6 report.",
+    "This analysis uses existing holdout predictions summarized by confusion matrices; no case-level records or probability outputs were retained for deeper case inspection."
+  ],
+  "limitations": [
+    "Calibration (reliability curves, Brier score, ECE) not evaluated because probability-level holdout outputs are not available in the report.",
+    "Metrics are dataset proxy metrics from ED-derived acuity labels, not OPD clinical validation.",
+    "Small tuning subset and split reproducibility details need review before final publication."
+  ],
+  "models": [
+    {
+      "feature_set": "A",
+      "family": "xgb",
+      "macro_f1": 0.8563467055037982,
+      "accuracy": 0.839,
+      "high_urgency_recall": 0.9693053311793215,
+      "undertriage_rate": 0.030694668820678513,
+      "class_metrics": [
+        {
+          "class": 1,
+          "support": 121,
+          "recall": 0.9173553719008265,
+          "precision": 0.9652173913043478,
+          "misses_by_prediction": {
+            "2": 10
+          }
+        },
+        {
+          "class": 2,
+          "support": 498,
+          "recall": 0.9538152610441767,
+          "precision": 0.9753593429158111,
+          "misses_by_prediction": {
+            "1": 4,
+            "3": 19
+          }
+        },
+        {
+          "class": 3,
+          "support": 1099,
+          "recall": 0.8753412192902639,
+          "precision": 0.8801463860933212,
+          "misses_by_prediction": {
+            "2": 2,
+            "4": 128,
+            "5": 7
+          }
+        },
+        {
+          "class": 4,
+          "support": 867,
+          "recall": 0.748558246828143,
+          "precision": 0.748558246828143,
+          "misses_by_prediction": {
+            "3": 107,
+            "5": 111
+          }
+        },
+        {
+          "class": 5,
+          "support": 415,
+          "recall": 0.7710843373493976,
+          "precision": 0.730593607305936,
+          "misses_by_prediction": {
+            "3": 5,
+            "4": 90
+          }
+        }
+      ],
+      "confusion_matrix": [
+        [
+          111,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          475,
+          19,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          962,
+          128,
+          7
+        ],
+        [
+          0,
+          0,
+          107,
+          649,
+          111
+        ],
+        [
+          0,
+          0,
+          5,
+          90,
+          320
+        ]
+      ]
+    },
+    {
+      "feature_set": "A",
+      "family": "rf",
+      "macro_f1": 0.8443611241709762,
+      "accuracy": 0.8236666666666667,
+      "high_urgency_recall": 0.9725363489499192,
+      "undertriage_rate": 0.027463651050080775,
+      "class_metrics": [
+        {
+          "class": 1,
+          "support": 121,
+          "recall": 0.9256198347107438,
+          "precision": 0.9572649572649573,
+          "misses_by_prediction": {
+            "2": 9
+          }
+        },
+        {
+          "class": 2,
+          "support": 498,
+          "recall": 0.9558232931726908,
+          "precision": 0.9694501018329938,
+          "misses_by_prediction": {
+            "1": 5,
+            "3": 17
+          }
+        },
+        {
+          "class": 3,
+          "support": 1099,
+          "recall": 0.8516833484986351,
+          "precision": 0.8931297709923665,
+          "misses_by_prediction": {
+            "2": 6,
+            "4": 148,
+            "5": 9
+          }
+        },
+        {
+          "class": 4,
+          "support": 867,
+          "recall": 0.7024221453287197,
+          "precision": 0.7319711538461539,
+          "misses_by_prediction": {
+            "3": 93,
+            "5": 165
+          }
+        },
+        {
+          "class": 5,
+          "support": 415,
+          "recall": 0.8144578313253013,
+          "precision": 0.66015625,
+          "misses_by_prediction": {
+            "3": 2,
+            "4": 75
+          }
+        }
+      ],
+      "confusion_matrix": [
+        [
+          112,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          476,
+          17,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          936,
+          148,
+          9
+        ],
+        [
+          0,
+          0,
+          93,
+          609,
+          165
+        ],
+        [
+          0,
+          0,
+          2,
+          75,
+          338
+        ]
+      ]
+    },
+    {
+      "feature_set": "B",
+      "family": "xgb",
+      "macro_f1": 0.8670424340252991,
+      "accuracy": 0.855,
+      "high_urgency_recall": 0.9725363489499192,
+      "undertriage_rate": 0.027463651050080775,
+      "class_metrics": [
+        {
+          "class": 1,
+          "support": 121,
+          "recall": 0.9008264462809917,
+          "precision": 0.9646017699115044,
+          "misses_by_prediction": {
+            "2": 12
+          }
+        },
+        {
+          "class": 2,
+          "support": 498,
+          "recall": 0.9578313253012049,
+          "precision": 0.9695121951219512,
+          "misses_by_prediction": {
+            "1": 4,
+            "3": 17
+          }
+        },
+        {
+          "class": 3,
+          "support": 1099,
+          "recall": 0.8935395814376706,
+          "precision": 0.8959854014598541,
+          "misses_by_prediction": {
+            "2": 3,
+            "4": 110,
+            "5": 4
+          }
+        },
+        {
+          "class": 4,
+          "support": 867,
+          "recall": 0.7716262975778547,
+          "precision": 0.7734104046242775,
+          "misses_by_prediction": {
+            "3": 96,
+            "5": 102
+          }
+        },
+        {
+          "class": 5,
+          "support": 415,
+          "recall": 0.7903614457831325,
+          "precision": 0.7557603686635944,
+          "misses_by_prediction": {
+            "3": 1,
+            "4": 86
+          }
+        }
+      ],
+      "confusion_matrix": [
+        [
+          109,
+          12,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          477,
+          17,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          982,
+          110,
+          4
+        ],
+        [
+          0,
+          0,
+          96,
+          669,
+          102
+        ],
+        [
+          0,
+          0,
+          1,
+          86,
+          328
+        ]
+      ]
+    },
+    {
+      "feature_set": "B",
+      "family": "rf",
+      "macro_f1": 0.8571689581059534,
+      "accuracy": 0.8393333333333334,
+      "high_urgency_recall": 0.9773828756058158,
+      "undertriage_rate": 0.022617124394184167,
+      "class_metrics": [
+        {
+          "class": 1,
+          "support": 121,
+          "recall": 0.9256198347107438,
+          "precision": 0.9491525423728814,
+          "misses_by_prediction": {
+            "2": 9
+          }
+        },
+        {
+          "class": 2,
+          "support": 498,
+          "recall": 0.9598393574297188,
+          "precision": 0.9695740365111561,
+          "misses_by_prediction": {
+            "1": 6,
+            "3": 14
+          }
+        },
+        {
+          "class": 3,
+          "support": 1099,
+          "recall": 0.8571428571428571,
+          "precision": 0.9040307101727447,
+          "misses_by_prediction": {
+            "2": 6,
+            "4": 146,
+            "5": 5
+          }
+        },
+        {
+          "class": 4,
+          "support": 867,
+          "recall": 0.7474048442906575,
+          "precision": 0.7448275862068966,
+          "misses_by_prediction": {
+            "3": 85,
+            "5": 134
+          }
+        },
+        {
+          "class": 5,
+          "support": 415,
+          "recall": 0.8144578313253013,
+          "precision": 0.7085953878406709,
+          "misses_by_prediction": {
+            "3": 1,
+            "4": 76
+          }
+        }
+      ],
+      "confusion_matrix": [
+        [
+          112,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          478,
+          14,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          942,
+          146,
+          5
+        ],
+        [
+          0,
+          0,
+          85,
+          648,
+          134
+        ],
+        [
+          0,
+          0,
+          1,
+          76,
+          338
+        ]
+      ]
+    }
+  ]
+}

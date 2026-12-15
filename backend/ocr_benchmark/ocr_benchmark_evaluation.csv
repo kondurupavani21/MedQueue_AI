@@ -1,0 +1,147 @@
+﻿sample_id,format,filename,field,expected,observed,matched,metric_type
+OCR-01,image,OCR-01_printed_prescription.png,patient_name,Nisha Varma,,True,text_presence_proxy
+OCR-01,image,OCR-01_printed_prescription.png,patient_id,P20001,,True,text_presence_proxy
+OCR-01,image,OCR-01_printed_prescription.png,age_sex,38 years / Female,,True,text_presence_proxy
+OCR-01,image,OCR-01_printed_prescription.png,date,2026-11-18,,True,text_presence_proxy
+OCR-01,image,OCR-01_printed_prescription.png,bp,122/78 mmHg,,True,text_presence_proxy
+OCR-01,image,OCR-01_printed_prescription.png,weight,64 kg,,True,text_presence_proxy
+OCR-01,image,OCR-01_printed_prescription.png,diagnosis,Acute gastritis (provisional),,True,text_presence_proxy
+OCR-01,image,OCR-01_printed_prescription.png,medication_1,Antacid suspension — dose as directed on label; verify with clinician,,True,text_presence_proxy
+OCR-01,image,OCR-01_printed_prescription.png,medication_2,Oral rehydration solution — use as directed,,True,text_presence_proxy
+OCR-01,pdf,OCR-01_printed_prescription.pdf,patient_name,Nisha Varma,,True,text_presence_proxy
+OCR-01,pdf,OCR-01_printed_prescription.pdf,patient_id,P20001,,True,text_presence_proxy
+OCR-01,pdf,OCR-01_printed_prescription.pdf,age_sex,38 years / Female,,True,text_presence_proxy
+OCR-01,pdf,OCR-01_printed_prescription.pdf,date,2026-11-18,,True,text_presence_proxy
+OCR-01,pdf,OCR-01_printed_prescription.pdf,bp,122/78 mmHg,,True,text_presence_proxy
+OCR-01,pdf,OCR-01_printed_prescription.pdf,weight,64 kg,,True,text_presence_proxy
+OCR-01,pdf,OCR-01_printed_prescription.pdf,diagnosis,Acute gastritis (provisional),,True,text_presence_proxy
+OCR-01,pdf,OCR-01_printed_prescription.pdf,medication_1,Antacid suspension — dose as directed on label; verify with clinician,,True,text_presence_proxy
+OCR-01,pdf,OCR-01_printed_prescription.pdf,medication_2,Oral rehydration solution — use as directed,,True,text_presence_proxy
+OCR-02,image,OCR-02_handwritten_prescription.png,patient_name,Kiran Rao,,True,text_presence_proxy
+OCR-02,image,OCR-02_handwritten_prescription.png,patient_id,P20002,,True,text_presence_proxy
+OCR-02,image,OCR-02_handwritten_prescription.png,age_sex,46 years / Male,,False,text_presence_proxy
+OCR-02,image,OCR-02_handwritten_prescription.png,date,2026-12-08,,False,text_presence_proxy
+OCR-02,image,OCR-02_handwritten_prescription.png,bp,128/82 mmHg,,True,text_presence_proxy
+OCR-02,image,OCR-02_handwritten_prescription.png,weight,72 kg,,True,text_presence_proxy
+OCR-02,image,OCR-02_handwritten_prescription.png,diagnosis,Type 2 diabetes mellitus; hypertension,,True,text_presence_proxy
+OCR-02,image,OCR-02_handwritten_prescription.png,medication_1,Metformin 500 mg — twice daily after meals,,False,text_presence_proxy
+OCR-02,image,OCR-02_handwritten_prescription.png,medication_2,Amlodipine 5 mg — once daily in morning,,False,text_presence_proxy
+OCR-02,image,OCR-02_handwritten_prescription.png,medication_3,Atorvastatin 10 mg — once daily at night,,False,text_presence_proxy
+OCR-02,image,OCR-02_handwritten_prescription.png,medication_4,Pantoprazole 40 mg — before breakfast,,False,text_presence_proxy
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,patient_name,Kiran Rao,,True,text_presence_proxy
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,patient_id,P20002,,True,text_presence_proxy
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,age_sex,46 years / Male,,False,text_presence_proxy
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,date,2026-12-08,,False,text_presence_proxy
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,bp,128/82 mmHg,,True,text_presence_proxy
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,weight,72 kg,,True,text_presence_proxy
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,diagnosis,Type 2 diabetes mellitus; hypertension,,True,text_presence_proxy
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,medication_1,Metformin 500 mg — twice daily after meals,,False,text_presence_proxy
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,medication_2,Amlodipine 5 mg — once daily in morning,,False,text_presence_proxy
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,medication_3,Atorvastatin 10 mg — once daily at night,,False,text_presence_proxy
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,medication_4,Pantoprazole 40 mg — before breakfast,,False,text_presence_proxy
+OCR-03,image,OCR-03_opd_assessment_form.png,patient_name,Farah Khan,,True,text_presence_proxy
+OCR-03,image,OCR-03_opd_assessment_form.png,patient_id,P20003,,True,text_presence_proxy
+OCR-03,image,OCR-03_opd_assessment_form.png,age,29,,True,text_presence_proxy
+OCR-03,image,OCR-03_opd_assessment_form.png,sex,Female,,True,text_presence_proxy
+OCR-03,image,OCR-03_opd_assessment_form.png,blood_group,B+,,True,text_presence_proxy
+OCR-03,image,OCR-03_opd_assessment_form.png,complaint,Intermittent abdominal discomfort for 3 days,,True,text_presence_proxy
+OCR-03,image,OCR-03_opd_assessment_form.png,duration,3 days,,True,text_presence_proxy
+OCR-03,image,OCR-03_opd_assessment_form.png,past_history,No known chronic illness reported,,True,text_presence_proxy
+OCR-03,image,OCR-03_opd_assessment_form.png,allergies,Not documented,,True,text_presence_proxy
+OCR-03,image,OCR-03_opd_assessment_form.png,bp,116/74 mmHg,,True,text_presence_proxy
+OCR-03,image,OCR-03_opd_assessment_form.png,pulse,80/min,,False,text_presence_proxy
+OCR-03,image,OCR-03_opd_assessment_form.png,temperature,36.9 C,,False,text_presence_proxy
+OCR-03,image,OCR-03_opd_assessment_form.png,spo2,99%,,True,text_presence_proxy
+OCR-03,image,OCR-03_opd_assessment_form.png,assessment,Abdominal pain — cause to be evaluated,,True,text_presence_proxy
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,patient_name,Farah Khan,,True,text_presence_proxy
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,patient_id,P20003,,True,text_presence_proxy
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,age,29,,True,text_presence_proxy
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,sex,Female,,True,text_presence_proxy
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,blood_group,B+,,True,text_presence_proxy
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,complaint,Intermittent abdominal discomfort for 3 days,,True,text_presence_proxy
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,duration,3 days,,True,text_presence_proxy
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,past_history,No known chronic illness reported,,True,text_presence_proxy
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,allergies,Not documented,,True,text_presence_proxy
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,bp,116/74 mmHg,,True,text_presence_proxy
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,pulse,80/min,,True,text_presence_proxy
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,temperature,36.9 C,,False,text_presence_proxy
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,spo2,99%,,True,text_presence_proxy
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,assessment,Abdominal pain — cause to be evaluated,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,patient_name,Dev Malhotra,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,patient_id,P20004,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,age_sex,55 / Male,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_1_name,Fasting plasma glucose,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_1_result,148,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_1_unit,mg/dL,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_1_reference_range,70–99,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_2_name,HbA1c,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_2_result,7.4,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_2_unit,%,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_2_reference_range,Below 5.7,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_3_name,Total cholesterol,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_3_result,198,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_3_unit,mg/dL,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_3_reference_range,Below 200,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_4_name,Creatinine,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_4_result,1.0,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_4_unit,mg/dL,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_4_reference_range,0.7–1.3,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_5_name,Hemoglobin,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_5_result,13.8,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_5_unit,g/dL,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_5_reference_range,13.0–17.0,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_6_name,TSH,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_6_result,2.6,,True,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_6_unit,mIU/L,,False,text_presence_proxy
+OCR-04,image,OCR-04_laboratory_report.png,test_6_reference_range,0.4–4.0,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,patient_name,Dev Malhotra,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,patient_id,P20004,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,age_sex,55 / Male,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_1_name,Fasting plasma glucose,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_1_result,148,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_1_unit,mg/dL,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_1_reference_range,70–99,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_2_name,HbA1c,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_2_result,7.4,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_2_unit,%,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_2_reference_range,Below 5.7,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_3_name,Total cholesterol,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_3_result,198,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_3_unit,mg/dL,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_3_reference_range,Below 200,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_4_name,Creatinine,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_4_result,1.0,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_4_unit,mg/dL,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_4_reference_range,0.7–1.3,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_5_name,Hemoglobin,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_5_result,13.8,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_5_unit,g/dL,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_5_reference_range,13.0–17.0,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_6_name,TSH,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_6_result,2.6,,True,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_6_unit,mIU/L,,False,text_presence_proxy
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_6_reference_range,0.4–4.0,,True,text_presence_proxy
+OCR-05,image,OCR-05_opd_checklist.png,patient_name,Leela Joseph,,True,text_presence_proxy
+OCR-05,image,OCR-05_opd_checklist.png,patient_id,P20005,,True,text_presence_proxy
+OCR-05,image,OCR-05_opd_checklist.png,age_sex,63 / Female,,True,text_presence_proxy
+OCR-05,image,OCR-05_opd_checklist.png,notes,Medication reconciliation pending. Clinician must complete review.,,True,text_presence_proxy
+OCR-05,image,OCR-05_opd_checklist.png,checklist.identity_confirmed,True,True,True,checkbox_adjacency_proxy
+OCR-05,image,OCR-05_opd_checklist.png,checklist.previous_records_available,True,True,True,checkbox_adjacency_proxy
+OCR-05,image,OCR-05_opd_checklist.png,checklist.medication_list_reviewed,False,False,True,checkbox_adjacency_proxy
+OCR-05,image,OCR-05_opd_checklist.png,checklist.allergy_status_recorded,True,True,True,checkbox_adjacency_proxy
+OCR-05,image,OCR-05_opd_checklist.png,checklist.vital_signs_measured,True,False,False,checkbox_adjacency_proxy
+OCR-05,image,OCR-05_opd_checklist.png,checklist.emergency_red_flags_identified,False,,False,checkbox_adjacency_proxy
+OCR-05,image,OCR-05_opd_checklist.png,checklist.consent_for_document_upload,True,True,True,checkbox_adjacency_proxy
+OCR-05,image,OCR-05_opd_checklist.png,checklist.clinician_review_completed,False,False,True,checkbox_adjacency_proxy
+OCR-05,pdf,OCR-05_opd_checklist.pdf,patient_name,Leela Joseph,,True,text_presence_proxy
+OCR-05,pdf,OCR-05_opd_checklist.pdf,patient_id,P20005,,True,text_presence_proxy
+OCR-05,pdf,OCR-05_opd_checklist.pdf,age_sex,63 / Female,,True,text_presence_proxy
+OCR-05,pdf,OCR-05_opd_checklist.pdf,notes,Medication reconciliation pending. Clinician must complete review.,,True,text_presence_proxy
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.identity_confirmed,True,True,True,checkbox_adjacency_proxy
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.previous_records_available,True,True,True,checkbox_adjacency_proxy
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.medication_list_reviewed,False,False,True,checkbox_adjacency_proxy
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.allergy_status_recorded,True,True,True,checkbox_adjacency_proxy
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.vital_signs_measured,True,False,False,checkbox_adjacency_proxy
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.emergency_red_flags_identified,False,True,False,checkbox_adjacency_proxy
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.consent_for_document_upload,True,False,False,checkbox_adjacency_proxy
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.clinician_review_completed,False,,False,checkbox_adjacency_proxy

@@ -1,0 +1,648 @@
+[
+  {
+    "sample_id": "OCR-01",
+    "document_type": "Printed prescription",
+    "format": "image",
+    "filename": "OCR-01_printed_prescription.png",
+    "engine": "Tesseract-OCR-Engine-v5.0",
+    "extraction_status": "EXTRACTED",
+    "extracted_text": "MEDQUEUE Al — SYNTHETIC OCR BENCHMARK\n\nOCR-01 | PRINTED PRESCRIPTION\n\nPrinted text recognition and structured field extraction\n\nFACILITY\n\nSRI LAKSHMI GENERAL CLINIC\n\nPATIENT NAME\n\nNisha Varma\n\nPATIENT ID\n\nP20001\n\nAGE / SEX\n\n38 years / Female\n\nDATE\n\n2026-11-18\n\nBP\n\n122/78 mmHg\n\nWEIGHT\n\n64 kg\n\nDIAGNOSIS\n\nAcute gastritis (provisional)\n\nMEDICATION 1\n\nAntacid suspension — dose as directed on label; verify with clinician\n\nMEDICATION 2\n\nOral rehydration solution — use as directed\n\nADVICE\n\nSmall frequent meals; maintain hydration.\n\nFOLLOW-UP\n\nReview if symptoms persist or worsen.\n\nFICTIONAL DATA ¢ NOT A VALID MEDICAL RECORD « NOT FOR CLINICAL USE",
+    "metadata": {
+      "page_count": 1,
+      "is_scanned": false,
+      "extraction_status": "EXTRACTED",
+      "preprocessing": [
+        {
+          "preprocessing_variant": "threshold",
+          "ocr_confidence": 93.82,
+          "ocr_psm": 11,
+          "recognized_word_count": 96,
+          "preprocessing_candidates_tested": 12,
+          "candidate_diagnostics": [
+            {
+              "variant": "threshold",
+              "psm": 11,
+              "confidence": 93.82,
+              "recognized_word_count": 96
+            },
+            {
+              "variant": "threshold",
+              "psm": 12,
+              "confidence": 93.82,
+              "recognized_word_count": 96
+            },
+            {
+              "variant": "threshold",
+              "psm": 6,
+              "confidence": 93.81,
+              "recognized_word_count": 96
+            }
+          ],
+          "confidence_is_not_clinical_accuracy": true
+        }
+      ]
+    },
+    "ground_truth": {
+      "patient_name": "Nisha Varma",
+      "patient_id": "P20001",
+      "age_sex": "38 years / Female",
+      "date": "2026-11-18",
+      "bp": "122/78 mmHg",
+      "weight": "64 kg",
+      "diagnosis": "Acute gastritis (provisional)",
+      "medications": [
+        "Antacid suspension — dose as directed on label; verify with clinician",
+        "Oral rehydration solution — use as directed"
+      ]
+    }
+  },
+  {
+    "sample_id": "OCR-01",
+    "document_type": "Printed prescription",
+    "format": "pdf",
+    "filename": "OCR-01_printed_prescription.pdf",
+    "engine": "Tesseract-OCR-Engine-v5.0",
+    "extraction_status": "EXTRACTED",
+    "extracted_text": "--- [Page 1] ---\nMEDQUEUE Al — SYNTHETIC OCR BENCHMARK\n\nOCR-O1 | PRINTED PRESCRIPTION\n\nPrinted text recognition and structured field extraction\n\nFACILITY\n\nSRI LAKSHMI GENERAL CLINIC\n\nPATIENT NAME\n\nNisha Varma\n\nPATIENT ID\n\nP20001\n\nAGE / SEX\n\n38 years / Female\n\nDATE\n\n2026-11-18\n\nBP\n\n122/78 mmHg\n\nWEIGHT\n\n64 kg\n\nDIAGNOSIS\n\nAcute gastritis (provisional)\n\nMEDICATION 1\n\nAntacid suspension — dose as directed on label; verify with clinician\n\nMEDICATION 2\n\nOral rehydration solution — use as directed\n\nADVICE\n\nSmall frequent meals; maintain hydration.\n\nFOLLOW-UP\n\nReview if symptoms persist or worsen.\n\nFICTIONAL DATA + NOT A VALID MEDICAL RECORD * NOT FOR CLINICAL USE",
+    "metadata": {
+      "page_count": 1,
+      "is_scanned": true,
+      "extraction_status": "EXTRACTED",
+      "preprocessing": [
+        {
+          "preprocessing_variant": "original",
+          "ocr_confidence": 93.59,
+          "ocr_psm": 11,
+          "recognized_word_count": 96,
+          "preprocessing_candidates_tested": 12,
+          "candidate_diagnostics": [
+            {
+              "variant": "original",
+              "psm": 11,
+              "confidence": 93.59,
+              "recognized_word_count": 96
+            },
+            {
+              "variant": "original",
+              "psm": 12,
+              "confidence": 93.59,
+              "recognized_word_count": 96
+            },
+            {
+              "variant": "grayscale_enhanced",
+              "psm": 11,
+              "confidence": 93.54,
+              "recognized_word_count": 96
+            }
+          ],
+          "confidence_is_not_clinical_accuracy": true
+        }
+      ]
+    },
+    "ground_truth": {
+      "patient_name": "Nisha Varma",
+      "patient_id": "P20001",
+      "age_sex": "38 years / Female",
+      "date": "2026-11-18",
+      "bp": "122/78 mmHg",
+      "weight": "64 kg",
+      "diagnosis": "Acute gastritis (provisional)",
+      "medications": [
+        "Antacid suspension — dose as directed on label; verify with clinician",
+        "Oral rehydration solution — use as directed"
+      ]
+    }
+  },
+  {
+    "sample_id": "OCR-02",
+    "document_type": "Handwritten prescription",
+    "format": "image",
+    "filename": "OCR-02_handwritten_prescription.png",
+    "engine": "Tesseract-OCR-Engine-v5.0",
+    "extraction_status": "EXTRACTED",
+    "extracted_text": "MEDQUEUE Al — SYNTHETIC OCR BENCHMARK\n\nOCR-02 | HANDWRITTEN PRESCRIPTION\n\nHandwriting recognition: medicine, strength, frequency and timing\n\nPatient: Kiran Rao\n\nPatient ID: P20002\n\nAge / Sex: 46 Y/ Male\n\nDate: 08/12/2026\n\nBP: 128/82 mmHg\n\nWt: 72 kg\n\nClinical notes: Type 2 diabetes mellitus; hypertension\n\nRx\n\n1) Tab. Metformin 500 mg — 1 tab twice daily after meals\n\n2) Tab. Amlodipine 5 mg — 1 tab once daily in morning\n\n3) Tab. Atorvastatin 10 mg — 1 tab once daily at night\n\n4) Tab. Pantoprazole 40 mg — 1 tab before breakfast\n\nAdvice: Low-salt diet; regular activity; home BP and glucose log\n\nReview after 4 weeks.\n\nFICTIONAL DATA * NOT A VALID MEDICAL RECORD ¢ NOT FOR CLINICAL USE",
+    "metadata": {
+      "page_count": 1,
+      "is_scanned": false,
+      "extraction_status": "EXTRACTED",
+      "preprocessing": [
+        {
+          "preprocessing_variant": "original",
+          "ocr_confidence": 93.63,
+          "ocr_psm": 11,
+          "recognized_word_count": 118,
+          "preprocessing_candidates_tested": 12,
+          "candidate_diagnostics": [
+            {
+              "variant": "original",
+              "psm": 11,
+              "confidence": 93.63,
+              "recognized_word_count": 118
+            },
+            {
+              "variant": "original",
+              "psm": 12,
+              "confidence": 93.63,
+              "recognized_word_count": 118
+            },
+            {
+              "variant": "grayscale_enhanced",
+              "psm": 11,
+              "confidence": 93.47,
+              "recognized_word_count": 118
+            }
+          ],
+          "confidence_is_not_clinical_accuracy": true
+        }
+      ]
+    },
+    "ground_truth": {
+      "patient_name": "Kiran Rao",
+      "patient_id": "P20002",
+      "age_sex": "46 years / Male",
+      "date": "2026-12-08",
+      "bp": "128/82 mmHg",
+      "weight": "72 kg",
+      "diagnosis": "Type 2 diabetes mellitus; hypertension",
+      "medications": [
+        "Metformin 500 mg — twice daily after meals",
+        "Amlodipine 5 mg — once daily in morning",
+        "Atorvastatin 10 mg — once daily at night",
+        "Pantoprazole 40 mg — before breakfast"
+      ]
+    }
+  },
+  {
+    "sample_id": "OCR-02",
+    "document_type": "Handwritten prescription",
+    "format": "pdf",
+    "filename": "OCR-02_handwritten_prescription.pdf",
+    "engine": "Tesseract-OCR-Engine-v5.0",
+    "extraction_status": "EXTRACTED",
+    "extracted_text": "--- [Page 1] ---\nMEDQUEUE Al — SYNTHETIC OCR BENCHMARK\n\nOCR-02 | HANDWRITTEN PRESCRIPTION\n\nHandwriting recognition: medicine, strength, frequency and timing\n\nPatient: Kiran Rao\n\nPatient ID: P20002\n\nAge / Sex: 46 Y / Male\n\nDate: 08/12/2026\n\nBP: 128/82 mmHg\n\nWt: 72 kg\n\nClinical notes: Type 2 diabetes mellitus; hypertension\n\nRx\n\n1) Tab. Metformin 500 mg — 1 tab twice daily after meals\n\n2) Tab. Amlodipine 5 mg — 1 tab once daily in morning\n\n3) Tab. Atorvastatin 10 mg — 1 tab once daily at night\n\n4) Tab. Pantoprazole 40 mg — 1 tab before breakfast\n\nAdvice: Low-salt diet; regular activity; home BP and glucose log.\n\nReview after 4 weeks.\n\nFICTIONAL DATA « NOT A VALID MEDICAL RECORD * NOT FOR CLINICAL USE",
+    "metadata": {
+      "page_count": 1,
+      "is_scanned": true,
+      "extraction_status": "EXTRACTED",
+      "preprocessing": [
+        {
+          "preprocessing_variant": "original",
+          "ocr_confidence": 93.48,
+          "ocr_psm": 11,
+          "recognized_word_count": 119,
+          "preprocessing_candidates_tested": 12,
+          "candidate_diagnostics": [
+            {
+              "variant": "original",
+              "psm": 11,
+              "confidence": 93.48,
+              "recognized_word_count": 119
+            },
+            {
+              "variant": "original",
+              "psm": 12,
+              "confidence": 93.48,
+              "recognized_word_count": 119
+            },
+            {
+              "variant": "threshold",
+              "psm": 11,
+              "confidence": 92.89,
+              "recognized_word_count": 120
+            }
+          ],
+          "confidence_is_not_clinical_accuracy": true
+        }
+      ]
+    },
+    "ground_truth": {
+      "patient_name": "Kiran Rao",
+      "patient_id": "P20002",
+      "age_sex": "46 years / Male",
+      "date": "2026-12-08",
+      "bp": "128/82 mmHg",
+      "weight": "72 kg",
+      "diagnosis": "Type 2 diabetes mellitus; hypertension",
+      "medications": [
+        "Metformin 500 mg — twice daily after meals",
+        "Amlodipine 5 mg — once daily in morning",
+        "Atorvastatin 10 mg — once daily at night",
+        "Pantoprazole 40 mg — before breakfast"
+      ]
+    }
+  },
+  {
+    "sample_id": "OCR-03",
+    "document_type": "OPD assessment form",
+    "format": "image",
+    "filename": "OCR-03_opd_assessment_form.png",
+    "engine": "Tesseract-OCR-Engine-v5.0",
+    "extraction_status": "EXTRACTED",
+    "extracted_text": "MEDQUEUE Al — SYNTHETIC OCR BENCHMARK\n\nOCR-03 | OPD ASSESSMENT FORM\n\nPatient fields, clinical notes, check boxes and vital signs\n\nPatient name\n\nFarah Khan\n\nPatient ID\n\nP20003\n\nAge\n\n29\n\nSex\n\nFemale\n\nBlood group\n\nB+\n\nIntermittent abdominal discomfort for 3 days\n\nChief complaint\n\nDuration\n\n3 days\n\nPast history\n\nNo known chronic illness reported\n\nAllergies\n\nNot documented\n\nBP\n\n116/74 mmHg\n\nPulse\n\n80/ min\n\nTemperature\n\n36.9C\n\nSpo2\n\n99%\n\nAssessment\n\nAbdominal pain — cause to be evaluated\n\nPlan\n\nClinical examination and clinician-directed investigations as appropriate\n\nFICTIONAL DATA ¢ NOT A VALID MEDICAL RECORD « NOT FOR CLINICAL USE",
+    "metadata": {
+      "page_count": 1,
+      "is_scanned": false,
+      "extraction_status": "EXTRACTED",
+      "preprocessing": [
+        {
+          "preprocessing_variant": "original",
+          "ocr_confidence": 93.32,
+          "ocr_psm": 11,
+          "recognized_word_count": 94,
+          "preprocessing_candidates_tested": 12,
+          "candidate_diagnostics": [
+            {
+              "variant": "original",
+              "psm": 11,
+              "confidence": 93.32,
+              "recognized_word_count": 94
+            },
+            {
+              "variant": "original",
+              "psm": 12,
+              "confidence": 93.32,
+              "recognized_word_count": 94
+            },
+            {
+              "variant": "threshold",
+              "psm": 11,
+              "confidence": 92.66,
+              "recognized_word_count": 95
+            }
+          ],
+          "confidence_is_not_clinical_accuracy": true
+        }
+      ]
+    },
+    "ground_truth": {
+      "patient_name": "Farah Khan",
+      "patient_id": "P20003",
+      "age": "29",
+      "sex": "Female",
+      "blood_group": "B+",
+      "complaint": "Intermittent abdominal discomfort for 3 days",
+      "duration": "3 days",
+      "past_history": "No known chronic illness reported",
+      "allergies": "Not documented",
+      "bp": "116/74 mmHg",
+      "pulse": "80/min",
+      "temperature": "36.9 C",
+      "spo2": "99%",
+      "assessment": "Abdominal pain — cause to be evaluated"
+    }
+  },
+  {
+    "sample_id": "OCR-03",
+    "document_type": "OPD assessment form",
+    "format": "pdf",
+    "filename": "OCR-03_opd_assessment_form.pdf",
+    "engine": "Tesseract-OCR-Engine-v5.0",
+    "extraction_status": "EXTRACTED",
+    "extracted_text": "--- [Page 1] ---\nMEDQUEUE Al — SYNTHETIC OCR BENCHMARK\n\nOCR-03 | OPD ASSESSMENT FORM\n\nPatient fields, clinical notes, check boxes and vital signs\n\nPatient name\n\nFarah Khan\n\nPatient ID\n\nP20003\n\nAge\n\n29\n\nSex\n\nFemale\n\nBlood group\n\nB+\n\nChief complaint\n\nIntermittent abdominal discomfort for 3 days\n\nDuration\n\n3 days\n\nPast history\n\nNo known chronic illness reported\n\nNot documented\n\nAllergies\n\nBP\n\n116/74 mmHg\n\nPulse\n\n80/min\n\nTemperature\n\n36.9C\n\nSpo2\n\n99%\n\nAssessment\n\nAbdominal pain — cause to be evaluated\n\nPlan\n\nClinical examination and clinician-directed investigations as appropriate\n\nFICTIONAL DATA + NOT A VALID MEDICAL RECORD * NOT FOR CLINICAL USE",
+    "metadata": {
+      "page_count": 1,
+      "is_scanned": true,
+      "extraction_status": "EXTRACTED",
+      "preprocessing": [
+        {
+          "preprocessing_variant": "original",
+          "ocr_confidence": 92.84,
+          "ocr_psm": 11,
+          "recognized_word_count": 93,
+          "preprocessing_candidates_tested": 12,
+          "candidate_diagnostics": [
+            {
+              "variant": "original",
+              "psm": 11,
+              "confidence": 92.84,
+              "recognized_word_count": 93
+            },
+            {
+              "variant": "original",
+              "psm": 12,
+              "confidence": 92.84,
+              "recognized_word_count": 93
+            },
+            {
+              "variant": "grayscale_enhanced",
+              "psm": 12,
+              "confidence": 92.54,
+              "recognized_word_count": 91
+            }
+          ],
+          "confidence_is_not_clinical_accuracy": true
+        }
+      ]
+    },
+    "ground_truth": {
+      "patient_name": "Farah Khan",
+      "patient_id": "P20003",
+      "age": "29",
+      "sex": "Female",
+      "blood_group": "B+",
+      "complaint": "Intermittent abdominal discomfort for 3 days",
+      "duration": "3 days",
+      "past_history": "No known chronic illness reported",
+      "allergies": "Not documented",
+      "bp": "116/74 mmHg",
+      "pulse": "80/min",
+      "temperature": "36.9 C",
+      "spo2": "99%",
+      "assessment": "Abdominal pain — cause to be evaluated"
+    }
+  },
+  {
+    "sample_id": "OCR-04",
+    "document_type": "Laboratory report",
+    "format": "image",
+    "filename": "OCR-04_laboratory_report.png",
+    "engine": "Tesseract-OCR-Engine-v5.0",
+    "extraction_status": "EXTRACTED",
+    "extracted_text": "MEDQUEUE Al — SYNTHETIC OCR BENCHMARK\n\nOCR-04 | LABORATORY REPORT\n\nTest names, numerical values, units and reference ranges\n\nPatient: Dev Malhotra\n\nPatient ID: P20004\n\nAge/Sex: 55 / Male\n\nCollection date: 2026-12-02\n\nReport status: Synthetic sample\n\nTEST NAME\n\nRESULT\n\nUNIT\n\nREFERENCE RANGE\n\nFasting plasma glucose\n\n148\n\nmg/dL\n\n70-99\n\nHbA1c\n\n7.4\n\n%\n\nBelow 5.7\n\nTotal cholesterol\n\n198\n\nBelow 200\n\nmg/dL\n\nCreatinine\n\n1.0\n\nmg/dL\n\n0.7-1.3\n\nHemoglobin\n\n13.8\n\ng/dL\n\n13.0-17.0\n\nTSH\n\n2.6\n\nmlU/L\n\n0.4-4.0\n\nComment: Synthetic values for OCR field extraction only.\n\nFICTIONAL DATA « NOT A VALID MEDICAL RECORD « NOT FOR CLINICAL USE",
+    "metadata": {
+      "page_count": 1,
+      "is_scanned": false,
+      "extraction_status": "EXTRACTED",
+      "preprocessing": [
+        {
+          "preprocessing_variant": "threshold",
+          "ocr_confidence": 93.08,
+          "ocr_psm": 11,
+          "recognized_word_count": 91,
+          "preprocessing_candidates_tested": 12,
+          "candidate_diagnostics": [
+            {
+              "variant": "threshold",
+              "psm": 11,
+              "confidence": 93.08,
+              "recognized_word_count": 91
+            },
+            {
+              "variant": "threshold",
+              "psm": 12,
+              "confidence": 93.08,
+              "recognized_word_count": 91
+            },
+            {
+              "variant": "original",
+              "psm": 11,
+              "confidence": 92.64,
+              "recognized_word_count": 91
+            }
+          ],
+          "confidence_is_not_clinical_accuracy": true
+        }
+      ]
+    },
+    "ground_truth": {
+      "patient_name": "Dev Malhotra",
+      "patient_id": "P20004",
+      "age_sex": "55 / Male",
+      "tests": [
+        {
+          "name": "Fasting plasma glucose",
+          "result": "148",
+          "unit": "mg/dL",
+          "reference_range": "70–99"
+        },
+        {
+          "name": "HbA1c",
+          "result": "7.4",
+          "unit": "%",
+          "reference_range": "Below 5.7"
+        },
+        {
+          "name": "Total cholesterol",
+          "result": "198",
+          "unit": "mg/dL",
+          "reference_range": "Below 200"
+        },
+        {
+          "name": "Creatinine",
+          "result": "1.0",
+          "unit": "mg/dL",
+          "reference_range": "0.7–1.3"
+        },
+        {
+          "name": "Hemoglobin",
+          "result": "13.8",
+          "unit": "g/dL",
+          "reference_range": "13.0–17.0"
+        },
+        {
+          "name": "TSH",
+          "result": "2.6",
+          "unit": "mIU/L",
+          "reference_range": "0.4–4.0"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "OCR-04",
+    "document_type": "Laboratory report",
+    "format": "pdf",
+    "filename": "OCR-04_laboratory_report.pdf",
+    "engine": "Tesseract-OCR-Engine-v5.0",
+    "extraction_status": "EXTRACTED",
+    "extracted_text": "--- [Page 1] ---\nMEDQUEUE Al — SYNTHETIC OCR BENCHMARK\n\nOCR-04 | LABORATORY REPORT\n\nTest names, numerical values, units and reference ranges\n\nPatient: Dev Malhotra\n\nPatient ID: P20004 Age/Sex: 55 / Male\n\nCollection date: 2026-12-02\n\nReport status: Synthetic sample\n\nTEST NAME\n\nRESULT\n\nUNIT\n\nREFERENCE RANGE\n\nFasting plasma glucose\n\n148\n\nmg/dL\n\n70-99\n\nHbA1c\n\n7.4\n\n%\n\nBelow 5.7\n\nTotal cholesterol\n\n198\n\nmg/dL\n\nBelow 200\n\nCreatinine\n\n1.0\n\nmg/dL\n\n0.7-1.3\n\n13.8\n\n13.0-17.0\n\nHemoglobin\n\ng/dL\n\nTSH\n\n2.6\n\nmlU/L\n\n0.4-4.0\n\nComment: Synthetic values for OCR field extraction only.\n\nFICTIONAL DATA ¢ NOT A VALID MEDICAL RECORD ¢ NOT FOR CLINICAL USE",
+    "metadata": {
+      "page_count": 1,
+      "is_scanned": true,
+      "extraction_status": "EXTRACTED",
+      "preprocessing": [
+        {
+          "preprocessing_variant": "grayscale_enhanced",
+          "ocr_confidence": 93.02,
+          "ocr_psm": 11,
+          "recognized_word_count": 91,
+          "preprocessing_candidates_tested": 12,
+          "candidate_diagnostics": [
+            {
+              "variant": "grayscale_enhanced",
+              "psm": 11,
+              "confidence": 93.02,
+              "recognized_word_count": 91
+            },
+            {
+              "variant": "grayscale_enhanced",
+              "psm": 12,
+              "confidence": 93.02,
+              "recognized_word_count": 91
+            },
+            {
+              "variant": "threshold",
+              "psm": 11,
+              "confidence": 91.89,
+              "recognized_word_count": 91
+            }
+          ],
+          "confidence_is_not_clinical_accuracy": true
+        }
+      ]
+    },
+    "ground_truth": {
+      "patient_name": "Dev Malhotra",
+      "patient_id": "P20004",
+      "age_sex": "55 / Male",
+      "tests": [
+        {
+          "name": "Fasting plasma glucose",
+          "result": "148",
+          "unit": "mg/dL",
+          "reference_range": "70–99"
+        },
+        {
+          "name": "HbA1c",
+          "result": "7.4",
+          "unit": "%",
+          "reference_range": "Below 5.7"
+        },
+        {
+          "name": "Total cholesterol",
+          "result": "198",
+          "unit": "mg/dL",
+          "reference_range": "Below 200"
+        },
+        {
+          "name": "Creatinine",
+          "result": "1.0",
+          "unit": "mg/dL",
+          "reference_range": "0.7–1.3"
+        },
+        {
+          "name": "Hemoglobin",
+          "result": "13.8",
+          "unit": "g/dL",
+          "reference_range": "13.0–17.0"
+        },
+        {
+          "name": "TSH",
+          "result": "2.6",
+          "unit": "mIU/L",
+          "reference_range": "0.4–4.0"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "OCR-05",
+    "document_type": "OPD checklist",
+    "format": "image",
+    "filename": "OCR-05_opd_checklist.png",
+    "engine": "Tesseract-OCR-Engine-v5.0",
+    "extraction_status": "EXTRACTED",
+    "extracted_text": "MEDQUEUE Al — SYNTHETIC OCR BENCHMARK\n\nOCR-05 | OPD CHECKLIST\n\nCheckbox detection, selected items and form completeness\n\nPatient: Leela Joseph\n\nPatient ID: P20005\n\nAge/Sex: 63 / Female\n\nINTAKE CHECKLIST\n\nIdentity confirmed\n\nYES\n\nPrevious records available\n\nYES\n\nMedication list reviewed\n\nNO\n\nYES\n\nDrug allergy status recorded\n\nYES\n\nVital signs measured\n\nNO\n\nEmergency red flags identified\n\nConsent for document upload\n\nYES\n\nClinician review completed\n\nNO\n\nNotes: Medication reconciliation pending. Clinician must complete review.\n\nFICTIONAL DATA * NOT A VALID MEDICAL RECORD ¢ NOT FOR CLINICAL USE",
+    "metadata": {
+      "page_count": 1,
+      "is_scanned": false,
+      "extraction_status": "EXTRACTED",
+      "preprocessing": [
+        {
+          "preprocessing_variant": "denoised_sharpened",
+          "ocr_confidence": 93.37,
+          "ocr_psm": 11,
+          "recognized_word_count": 84,
+          "preprocessing_candidates_tested": 12,
+          "candidate_diagnostics": [
+            {
+              "variant": "denoised_sharpened",
+              "psm": 11,
+              "confidence": 93.37,
+              "recognized_word_count": 84
+            },
+            {
+              "variant": "threshold",
+              "psm": 11,
+              "confidence": 92.68,
+              "recognized_word_count": 85
+            },
+            {
+              "variant": "threshold",
+              "psm": 12,
+              "confidence": 92.68,
+              "recognized_word_count": 85
+            }
+          ],
+          "confidence_is_not_clinical_accuracy": true
+        }
+      ]
+    },
+    "ground_truth": {
+      "patient_name": "Leela Joseph",
+      "patient_id": "P20005",
+      "age_sex": "63 / Female",
+      "checklist": {
+        "identity_confirmed": true,
+        "previous_records_available": true,
+        "medication_list_reviewed": false,
+        "allergy_status_recorded": true,
+        "vital_signs_measured": true,
+        "emergency_red_flags_identified": false,
+        "consent_for_document_upload": true,
+        "clinician_review_completed": false
+      },
+      "notes": "Medication reconciliation pending. Clinician must complete review."
+    }
+  },
+  {
+    "sample_id": "OCR-05",
+    "document_type": "OPD checklist",
+    "format": "pdf",
+    "filename": "OCR-05_opd_checklist.pdf",
+    "engine": "Tesseract-OCR-Engine-v5.0",
+    "extraction_status": "EXTRACTED",
+    "extracted_text": "--- [Page 1] ---\nMEDQUEUE Al — SYNTHETIC OCR BENCHMARK\n\nOCR-05 | OPD CHECKLIST\n\nCheckbox detection, selected items and form completeness\n\nPatient: Leela Joseph\n\nPatient ID: P20005\n\nAge/Sex: 63 / Female\n\nINTAKE CHECKLIST\n\nIdentity confirmed\n\nYES\n\nPrevious records available\n\nYES\n\nMedication list reviewed\n\nNO\n\nDrug allergy status recorded\n\nYES\n\nYES\n\nVital signs measured\n\nNO\n\nEmergency red flags identified\n\nYES\n\nConsent for document upload\n\nNO\n\nClinician review completed\n\nNotes: Medication reconciliation pending. Clinician must complete review.\n\nFICTIONAL DATA ¢ NOT A VALID MEDICAL RECORD ¢ NOT FOR CLINICAL USE",
+    "metadata": {
+      "page_count": 1,
+      "is_scanned": true,
+      "extraction_status": "EXTRACTED",
+      "preprocessing": [
+        {
+          "preprocessing_variant": "grayscale_enhanced",
+          "ocr_confidence": 94.51,
+          "ocr_psm": 11,
+          "recognized_word_count": 84,
+          "preprocessing_candidates_tested": 12,
+          "candidate_diagnostics": [
+            {
+              "variant": "grayscale_enhanced",
+              "psm": 11,
+              "confidence": 94.51,
+              "recognized_word_count": 84
+            },
+            {
+              "variant": "denoised_sharpened",
+              "psm": 11,
+              "confidence": 93.48,
+              "recognized_word_count": 84
+            },
+            {
+              "variant": "grayscale_enhanced",
+              "psm": 12,
+              "confidence": 93.4,
+              "recognized_word_count": 85
+            }
+          ],
+          "confidence_is_not_clinical_accuracy": true
+        }
+      ]
+    },
+    "ground_truth": {
+      "patient_name": "Leela Joseph",
+      "patient_id": "P20005",
+      "age_sex": "63 / Female",
+      "checklist": {
+        "identity_confirmed": true,
+        "previous_records_available": true,
+        "medication_list_reviewed": false,
+        "allergy_status_recorded": true,
+        "vital_signs_measured": true,
+        "emergency_red_flags_identified": false,
+        "consent_for_document_upload": true,
+        "clinician_review_completed": false
+      },
+      "notes": "Medication reconciliation pending. Clinician must complete review."
+    }
+  }
+]

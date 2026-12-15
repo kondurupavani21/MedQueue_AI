@@ -1,0 +1,1419 @@
+{
+  "evaluation_type": "text_presence_and_checkbox_adjacency_proxy",
+  "clinical_accuracy_claim": false,
+  "total_checks": 146,
+  "matched_checks": 123,
+  "overall_proxy_coverage_percent": 84.25,
+  "results_by_sample_and_format": [
+    {
+      "sample_id": "OCR-01",
+      "format": "image",
+      "matched": 9,
+      "total": 9,
+      "proxy_coverage_percent": 100.0
+    },
+    {
+      "sample_id": "OCR-01",
+      "format": "pdf",
+      "matched": 9,
+      "total": 9,
+      "proxy_coverage_percent": 100.0
+    },
+    {
+      "sample_id": "OCR-02",
+      "format": "image",
+      "matched": 5,
+      "total": 11,
+      "proxy_coverage_percent": 45.45
+    },
+    {
+      "sample_id": "OCR-02",
+      "format": "pdf",
+      "matched": 5,
+      "total": 11,
+      "proxy_coverage_percent": 45.45
+    },
+    {
+      "sample_id": "OCR-03",
+      "format": "image",
+      "matched": 12,
+      "total": 14,
+      "proxy_coverage_percent": 85.71
+    },
+    {
+      "sample_id": "OCR-03",
+      "format": "pdf",
+      "matched": 13,
+      "total": 14,
+      "proxy_coverage_percent": 92.86
+    },
+    {
+      "sample_id": "OCR-04",
+      "format": "image",
+      "matched": 26,
+      "total": 27,
+      "proxy_coverage_percent": 96.3
+    },
+    {
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "matched": 26,
+      "total": 27,
+      "proxy_coverage_percent": 96.3
+    },
+    {
+      "sample_id": "OCR-05",
+      "format": "image",
+      "matched": 10,
+      "total": 12,
+      "proxy_coverage_percent": 83.33
+    },
+    {
+      "sample_id": "OCR-05",
+      "format": "pdf",
+      "matched": 8,
+      "total": 12,
+      "proxy_coverage_percent": 66.67
+    }
+  ],
+  "field_checks": [
+    {
+      "field": "patient_name",
+      "expected": "Nisha Varma",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "image",
+      "filename": "OCR-01_printed_prescription.png"
+    },
+    {
+      "field": "patient_id",
+      "expected": "P20001",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "image",
+      "filename": "OCR-01_printed_prescription.png"
+    },
+    {
+      "field": "age_sex",
+      "expected": "38 years / Female",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "image",
+      "filename": "OCR-01_printed_prescription.png"
+    },
+    {
+      "field": "date",
+      "expected": "2026-11-18",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "image",
+      "filename": "OCR-01_printed_prescription.png"
+    },
+    {
+      "field": "bp",
+      "expected": "122/78 mmHg",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "image",
+      "filename": "OCR-01_printed_prescription.png"
+    },
+    {
+      "field": "weight",
+      "expected": "64 kg",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "image",
+      "filename": "OCR-01_printed_prescription.png"
+    },
+    {
+      "field": "diagnosis",
+      "expected": "Acute gastritis (provisional)",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "image",
+      "filename": "OCR-01_printed_prescription.png"
+    },
+    {
+      "field": "medication_1",
+      "expected": "Antacid suspension — dose as directed on label; verify with clinician",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "image",
+      "filename": "OCR-01_printed_prescription.png"
+    },
+    {
+      "field": "medication_2",
+      "expected": "Oral rehydration solution — use as directed",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "image",
+      "filename": "OCR-01_printed_prescription.png"
+    },
+    {
+      "field": "patient_name",
+      "expected": "Nisha Varma",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "pdf",
+      "filename": "OCR-01_printed_prescription.pdf"
+    },
+    {
+      "field": "patient_id",
+      "expected": "P20001",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "pdf",
+      "filename": "OCR-01_printed_prescription.pdf"
+    },
+    {
+      "field": "age_sex",
+      "expected": "38 years / Female",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "pdf",
+      "filename": "OCR-01_printed_prescription.pdf"
+    },
+    {
+      "field": "date",
+      "expected": "2026-11-18",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "pdf",
+      "filename": "OCR-01_printed_prescription.pdf"
+    },
+    {
+      "field": "bp",
+      "expected": "122/78 mmHg",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "pdf",
+      "filename": "OCR-01_printed_prescription.pdf"
+    },
+    {
+      "field": "weight",
+      "expected": "64 kg",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "pdf",
+      "filename": "OCR-01_printed_prescription.pdf"
+    },
+    {
+      "field": "diagnosis",
+      "expected": "Acute gastritis (provisional)",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "pdf",
+      "filename": "OCR-01_printed_prescription.pdf"
+    },
+    {
+      "field": "medication_1",
+      "expected": "Antacid suspension — dose as directed on label; verify with clinician",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "pdf",
+      "filename": "OCR-01_printed_prescription.pdf"
+    },
+    {
+      "field": "medication_2",
+      "expected": "Oral rehydration solution — use as directed",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-01",
+      "format": "pdf",
+      "filename": "OCR-01_printed_prescription.pdf"
+    },
+    {
+      "field": "patient_name",
+      "expected": "Kiran Rao",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "image",
+      "filename": "OCR-02_handwritten_prescription.png"
+    },
+    {
+      "field": "patient_id",
+      "expected": "P20002",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "image",
+      "filename": "OCR-02_handwritten_prescription.png"
+    },
+    {
+      "field": "age_sex",
+      "expected": "46 years / Male",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "image",
+      "filename": "OCR-02_handwritten_prescription.png"
+    },
+    {
+      "field": "date",
+      "expected": "2026-12-08",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "image",
+      "filename": "OCR-02_handwritten_prescription.png"
+    },
+    {
+      "field": "bp",
+      "expected": "128/82 mmHg",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "image",
+      "filename": "OCR-02_handwritten_prescription.png"
+    },
+    {
+      "field": "weight",
+      "expected": "72 kg",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "image",
+      "filename": "OCR-02_handwritten_prescription.png"
+    },
+    {
+      "field": "diagnosis",
+      "expected": "Type 2 diabetes mellitus; hypertension",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "image",
+      "filename": "OCR-02_handwritten_prescription.png"
+    },
+    {
+      "field": "medication_1",
+      "expected": "Metformin 500 mg — twice daily after meals",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "image",
+      "filename": "OCR-02_handwritten_prescription.png"
+    },
+    {
+      "field": "medication_2",
+      "expected": "Amlodipine 5 mg — once daily in morning",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "image",
+      "filename": "OCR-02_handwritten_prescription.png"
+    },
+    {
+      "field": "medication_3",
+      "expected": "Atorvastatin 10 mg — once daily at night",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "image",
+      "filename": "OCR-02_handwritten_prescription.png"
+    },
+    {
+      "field": "medication_4",
+      "expected": "Pantoprazole 40 mg — before breakfast",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "image",
+      "filename": "OCR-02_handwritten_prescription.png"
+    },
+    {
+      "field": "patient_name",
+      "expected": "Kiran Rao",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "pdf",
+      "filename": "OCR-02_handwritten_prescription.pdf"
+    },
+    {
+      "field": "patient_id",
+      "expected": "P20002",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "pdf",
+      "filename": "OCR-02_handwritten_prescription.pdf"
+    },
+    {
+      "field": "age_sex",
+      "expected": "46 years / Male",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "pdf",
+      "filename": "OCR-02_handwritten_prescription.pdf"
+    },
+    {
+      "field": "date",
+      "expected": "2026-12-08",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "pdf",
+      "filename": "OCR-02_handwritten_prescription.pdf"
+    },
+    {
+      "field": "bp",
+      "expected": "128/82 mmHg",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "pdf",
+      "filename": "OCR-02_handwritten_prescription.pdf"
+    },
+    {
+      "field": "weight",
+      "expected": "72 kg",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "pdf",
+      "filename": "OCR-02_handwritten_prescription.pdf"
+    },
+    {
+      "field": "diagnosis",
+      "expected": "Type 2 diabetes mellitus; hypertension",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "pdf",
+      "filename": "OCR-02_handwritten_prescription.pdf"
+    },
+    {
+      "field": "medication_1",
+      "expected": "Metformin 500 mg — twice daily after meals",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "pdf",
+      "filename": "OCR-02_handwritten_prescription.pdf"
+    },
+    {
+      "field": "medication_2",
+      "expected": "Amlodipine 5 mg — once daily in morning",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "pdf",
+      "filename": "OCR-02_handwritten_prescription.pdf"
+    },
+    {
+      "field": "medication_3",
+      "expected": "Atorvastatin 10 mg — once daily at night",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "pdf",
+      "filename": "OCR-02_handwritten_prescription.pdf"
+    },
+    {
+      "field": "medication_4",
+      "expected": "Pantoprazole 40 mg — before breakfast",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-02",
+      "format": "pdf",
+      "filename": "OCR-02_handwritten_prescription.pdf"
+    },
+    {
+      "field": "patient_name",
+      "expected": "Farah Khan",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "image",
+      "filename": "OCR-03_opd_assessment_form.png"
+    },
+    {
+      "field": "patient_id",
+      "expected": "P20003",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "image",
+      "filename": "OCR-03_opd_assessment_form.png"
+    },
+    {
+      "field": "age",
+      "expected": "29",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "image",
+      "filename": "OCR-03_opd_assessment_form.png"
+    },
+    {
+      "field": "sex",
+      "expected": "Female",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "image",
+      "filename": "OCR-03_opd_assessment_form.png"
+    },
+    {
+      "field": "blood_group",
+      "expected": "B+",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "image",
+      "filename": "OCR-03_opd_assessment_form.png"
+    },
+    {
+      "field": "complaint",
+      "expected": "Intermittent abdominal discomfort for 3 days",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "image",
+      "filename": "OCR-03_opd_assessment_form.png"
+    },
+    {
+      "field": "duration",
+      "expected": "3 days",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "image",
+      "filename": "OCR-03_opd_assessment_form.png"
+    },
+    {
+      "field": "past_history",
+      "expected": "No known chronic illness reported",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "image",
+      "filename": "OCR-03_opd_assessment_form.png"
+    },
+    {
+      "field": "allergies",
+      "expected": "Not documented",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "image",
+      "filename": "OCR-03_opd_assessment_form.png"
+    },
+    {
+      "field": "bp",
+      "expected": "116/74 mmHg",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "image",
+      "filename": "OCR-03_opd_assessment_form.png"
+    },
+    {
+      "field": "pulse",
+      "expected": "80/min",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "image",
+      "filename": "OCR-03_opd_assessment_form.png"
+    },
+    {
+      "field": "temperature",
+      "expected": "36.9 C",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "image",
+      "filename": "OCR-03_opd_assessment_form.png"
+    },
+    {
+      "field": "spo2",
+      "expected": "99%",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "image",
+      "filename": "OCR-03_opd_assessment_form.png"
+    },
+    {
+      "field": "assessment",
+      "expected": "Abdominal pain — cause to be evaluated",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "image",
+      "filename": "OCR-03_opd_assessment_form.png"
+    },
+    {
+      "field": "patient_name",
+      "expected": "Farah Khan",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "pdf",
+      "filename": "OCR-03_opd_assessment_form.pdf"
+    },
+    {
+      "field": "patient_id",
+      "expected": "P20003",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "pdf",
+      "filename": "OCR-03_opd_assessment_form.pdf"
+    },
+    {
+      "field": "age",
+      "expected": "29",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "pdf",
+      "filename": "OCR-03_opd_assessment_form.pdf"
+    },
+    {
+      "field": "sex",
+      "expected": "Female",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "pdf",
+      "filename": "OCR-03_opd_assessment_form.pdf"
+    },
+    {
+      "field": "blood_group",
+      "expected": "B+",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "pdf",
+      "filename": "OCR-03_opd_assessment_form.pdf"
+    },
+    {
+      "field": "complaint",
+      "expected": "Intermittent abdominal discomfort for 3 days",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "pdf",
+      "filename": "OCR-03_opd_assessment_form.pdf"
+    },
+    {
+      "field": "duration",
+      "expected": "3 days",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "pdf",
+      "filename": "OCR-03_opd_assessment_form.pdf"
+    },
+    {
+      "field": "past_history",
+      "expected": "No known chronic illness reported",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "pdf",
+      "filename": "OCR-03_opd_assessment_form.pdf"
+    },
+    {
+      "field": "allergies",
+      "expected": "Not documented",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "pdf",
+      "filename": "OCR-03_opd_assessment_form.pdf"
+    },
+    {
+      "field": "bp",
+      "expected": "116/74 mmHg",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "pdf",
+      "filename": "OCR-03_opd_assessment_form.pdf"
+    },
+    {
+      "field": "pulse",
+      "expected": "80/min",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "pdf",
+      "filename": "OCR-03_opd_assessment_form.pdf"
+    },
+    {
+      "field": "temperature",
+      "expected": "36.9 C",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "pdf",
+      "filename": "OCR-03_opd_assessment_form.pdf"
+    },
+    {
+      "field": "spo2",
+      "expected": "99%",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "pdf",
+      "filename": "OCR-03_opd_assessment_form.pdf"
+    },
+    {
+      "field": "assessment",
+      "expected": "Abdominal pain — cause to be evaluated",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-03",
+      "format": "pdf",
+      "filename": "OCR-03_opd_assessment_form.pdf"
+    },
+    {
+      "field": "patient_name",
+      "expected": "Dev Malhotra",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "patient_id",
+      "expected": "P20004",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "age_sex",
+      "expected": "55 / Male",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_1_name",
+      "expected": "Fasting plasma glucose",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_1_result",
+      "expected": "148",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_1_unit",
+      "expected": "mg/dL",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_1_reference_range",
+      "expected": "70–99",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_2_name",
+      "expected": "HbA1c",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_2_result",
+      "expected": "7.4",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_2_unit",
+      "expected": "%",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_2_reference_range",
+      "expected": "Below 5.7",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_3_name",
+      "expected": "Total cholesterol",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_3_result",
+      "expected": "198",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_3_unit",
+      "expected": "mg/dL",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_3_reference_range",
+      "expected": "Below 200",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_4_name",
+      "expected": "Creatinine",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_4_result",
+      "expected": "1.0",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_4_unit",
+      "expected": "mg/dL",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_4_reference_range",
+      "expected": "0.7–1.3",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_5_name",
+      "expected": "Hemoglobin",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_5_result",
+      "expected": "13.8",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_5_unit",
+      "expected": "g/dL",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_5_reference_range",
+      "expected": "13.0–17.0",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_6_name",
+      "expected": "TSH",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_6_result",
+      "expected": "2.6",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_6_unit",
+      "expected": "mIU/L",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "test_6_reference_range",
+      "expected": "0.4–4.0",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "image",
+      "filename": "OCR-04_laboratory_report.png"
+    },
+    {
+      "field": "patient_name",
+      "expected": "Dev Malhotra",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "patient_id",
+      "expected": "P20004",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "age_sex",
+      "expected": "55 / Male",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_1_name",
+      "expected": "Fasting plasma glucose",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_1_result",
+      "expected": "148",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_1_unit",
+      "expected": "mg/dL",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_1_reference_range",
+      "expected": "70–99",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_2_name",
+      "expected": "HbA1c",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_2_result",
+      "expected": "7.4",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_2_unit",
+      "expected": "%",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_2_reference_range",
+      "expected": "Below 5.7",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_3_name",
+      "expected": "Total cholesterol",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_3_result",
+      "expected": "198",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_3_unit",
+      "expected": "mg/dL",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_3_reference_range",
+      "expected": "Below 200",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_4_name",
+      "expected": "Creatinine",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_4_result",
+      "expected": "1.0",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_4_unit",
+      "expected": "mg/dL",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_4_reference_range",
+      "expected": "0.7–1.3",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_5_name",
+      "expected": "Hemoglobin",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_5_result",
+      "expected": "13.8",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_5_unit",
+      "expected": "g/dL",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_5_reference_range",
+      "expected": "13.0–17.0",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_6_name",
+      "expected": "TSH",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_6_result",
+      "expected": "2.6",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_6_unit",
+      "expected": "mIU/L",
+      "matched": false,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "test_6_reference_range",
+      "expected": "0.4–4.0",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-04",
+      "format": "pdf",
+      "filename": "OCR-04_laboratory_report.pdf"
+    },
+    {
+      "field": "patient_name",
+      "expected": "Leela Joseph",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-05",
+      "format": "image",
+      "filename": "OCR-05_opd_checklist.png"
+    },
+    {
+      "field": "patient_id",
+      "expected": "P20005",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-05",
+      "format": "image",
+      "filename": "OCR-05_opd_checklist.png"
+    },
+    {
+      "field": "age_sex",
+      "expected": "63 / Female",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-05",
+      "format": "image",
+      "filename": "OCR-05_opd_checklist.png"
+    },
+    {
+      "field": "notes",
+      "expected": "Medication reconciliation pending. Clinician must complete review.",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-05",
+      "format": "image",
+      "filename": "OCR-05_opd_checklist.png"
+    },
+    {
+      "field": "checklist.identity_confirmed",
+      "expected": true,
+      "observed": true,
+      "matched": true,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "image",
+      "filename": "OCR-05_opd_checklist.png"
+    },
+    {
+      "field": "checklist.previous_records_available",
+      "expected": true,
+      "observed": true,
+      "matched": true,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "image",
+      "filename": "OCR-05_opd_checklist.png"
+    },
+    {
+      "field": "checklist.medication_list_reviewed",
+      "expected": false,
+      "observed": false,
+      "matched": true,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "image",
+      "filename": "OCR-05_opd_checklist.png"
+    },
+    {
+      "field": "checklist.allergy_status_recorded",
+      "expected": true,
+      "observed": true,
+      "matched": true,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "image",
+      "filename": "OCR-05_opd_checklist.png"
+    },
+    {
+      "field": "checklist.vital_signs_measured",
+      "expected": true,
+      "observed": false,
+      "matched": false,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "image",
+      "filename": "OCR-05_opd_checklist.png"
+    },
+    {
+      "field": "checklist.emergency_red_flags_identified",
+      "expected": false,
+      "observed": null,
+      "matched": false,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "image",
+      "filename": "OCR-05_opd_checklist.png"
+    },
+    {
+      "field": "checklist.consent_for_document_upload",
+      "expected": true,
+      "observed": true,
+      "matched": true,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "image",
+      "filename": "OCR-05_opd_checklist.png"
+    },
+    {
+      "field": "checklist.clinician_review_completed",
+      "expected": false,
+      "observed": false,
+      "matched": true,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "image",
+      "filename": "OCR-05_opd_checklist.png"
+    },
+    {
+      "field": "patient_name",
+      "expected": "Leela Joseph",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-05",
+      "format": "pdf",
+      "filename": "OCR-05_opd_checklist.pdf"
+    },
+    {
+      "field": "patient_id",
+      "expected": "P20005",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-05",
+      "format": "pdf",
+      "filename": "OCR-05_opd_checklist.pdf"
+    },
+    {
+      "field": "age_sex",
+      "expected": "63 / Female",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-05",
+      "format": "pdf",
+      "filename": "OCR-05_opd_checklist.pdf"
+    },
+    {
+      "field": "notes",
+      "expected": "Medication reconciliation pending. Clinician must complete review.",
+      "matched": true,
+      "metric_type": "text_presence_proxy",
+      "sample_id": "OCR-05",
+      "format": "pdf",
+      "filename": "OCR-05_opd_checklist.pdf"
+    },
+    {
+      "field": "checklist.identity_confirmed",
+      "expected": true,
+      "observed": true,
+      "matched": true,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "pdf",
+      "filename": "OCR-05_opd_checklist.pdf"
+    },
+    {
+      "field": "checklist.previous_records_available",
+      "expected": true,
+      "observed": true,
+      "matched": true,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "pdf",
+      "filename": "OCR-05_opd_checklist.pdf"
+    },
+    {
+      "field": "checklist.medication_list_reviewed",
+      "expected": false,
+      "observed": false,
+      "matched": true,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "pdf",
+      "filename": "OCR-05_opd_checklist.pdf"
+    },
+    {
+      "field": "checklist.allergy_status_recorded",
+      "expected": true,
+      "observed": true,
+      "matched": true,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "pdf",
+      "filename": "OCR-05_opd_checklist.pdf"
+    },
+    {
+      "field": "checklist.vital_signs_measured",
+      "expected": true,
+      "observed": false,
+      "matched": false,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "pdf",
+      "filename": "OCR-05_opd_checklist.pdf"
+    },
+    {
+      "field": "checklist.emergency_red_flags_identified",
+      "expected": false,
+      "observed": true,
+      "matched": false,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "pdf",
+      "filename": "OCR-05_opd_checklist.pdf"
+    },
+    {
+      "field": "checklist.consent_for_document_upload",
+      "expected": true,
+      "observed": false,
+      "matched": false,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "pdf",
+      "filename": "OCR-05_opd_checklist.pdf"
+    },
+    {
+      "field": "checklist.clinician_review_completed",
+      "expected": false,
+      "observed": null,
+      "matched": false,
+      "metric_type": "checkbox_adjacency_proxy",
+      "sample_id": "OCR-05",
+      "format": "pdf",
+      "filename": "OCR-05_opd_checklist.pdf"
+    }
+  ],
+  "limitations": [
+    "Text presence does not prove that a value is assigned to the correct field.",
+    "Medication phrase matching is not a clinical medication validation.",
+    "Laboratory components are checked individually, not as verified row associations.",
+    "Checkbox adjacency is vulnerable to OCR reading-order errors.",
+    "Ground truth does not provide complete verbatim transcriptions for CER/WER.",
+    "Tesseract confidence is not clinical accuracy."
+  ]
+}

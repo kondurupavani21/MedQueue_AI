@@ -1,0 +1,155 @@
+﻿sample_id,format,filename,field,expected,observed,matched,status,metric_type,note
+OCR-01,image,OCR-01_printed_prescription.png,patient_name,Nisha Varma,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,image,OCR-01_printed_prescription.png,patient_id,P20001,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,image,OCR-01_printed_prescription.png,age_sex,38 years / Female,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,image,OCR-01_printed_prescription.png,date,2026-11-18,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,image,OCR-01_printed_prescription.png,bp,122/78 mmHg,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,image,OCR-01_printed_prescription.png,weight,64 kg,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,image,OCR-01_printed_prescription.png,diagnosis,Acute gastritis (provisional),See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,image,OCR-01_printed_prescription.png,medication_1,Antacid suspension — dose as directed on label; verify with clinician,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,image,OCR-01_printed_prescription.png,medication_2,Oral rehydration solution — use as directed,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,pdf,OCR-01_printed_prescription.pdf,patient_name,Nisha Varma,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,pdf,OCR-01_printed_prescription.pdf,patient_id,P20001,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,pdf,OCR-01_printed_prescription.pdf,age_sex,38 years / Female,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,pdf,OCR-01_printed_prescription.pdf,date,2026-11-18,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,pdf,OCR-01_printed_prescription.pdf,bp,122/78 mmHg,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,pdf,OCR-01_printed_prescription.pdf,weight,64 kg,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,pdf,OCR-01_printed_prescription.pdf,diagnosis,Acute gastritis (provisional),See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,pdf,OCR-01_printed_prescription.pdf,medication_1,Antacid suspension — dose as directed on label; verify with clinician,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-01,pdf,OCR-01_printed_prescription.pdf,medication_2,Oral rehydration solution — use as directed,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-02,image,OCR-02_handwritten_prescription.png,patient_name,Kiran Rao,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-02,image,OCR-02_handwritten_prescription.png,patient_id,P20002,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-02,image,OCR-02_handwritten_prescription.png,age_sex,46 years / Male,See extracted_text,False,MISMATCH,normalized_text_presence,
+OCR-02,image,OCR-02_handwritten_prescription.png,date,2026-12-08,See extracted_text,False,MISMATCH,normalized_text_presence,
+OCR-02,image,OCR-02_handwritten_prescription.png,bp,128/82 mmHg,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-02,image,OCR-02_handwritten_prescription.png,weight,72 kg,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-02,image,OCR-02_handwritten_prescription.png,diagnosis,Type 2 diabetes mellitus; hypertension,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-02,image,OCR-02_handwritten_prescription.png,medication_1.name_strength,Metformin 500 mg,See extracted_text,True,MATCH,normalized_medication_identity,Medicine name and strength checked together.
+OCR-02,image,OCR-02_handwritten_prescription.png,medication_1.instruction,twice daily after meals,See extracted_text,True,MATCH,normalized_instruction_presence,Tablet/capsule count wording is ignored; timing/frequency words are retained.
+OCR-02,image,OCR-02_handwritten_prescription.png,medication_2.name_strength,Amlodipine 5 mg,See extracted_text,True,MATCH,normalized_medication_identity,Medicine name and strength checked together.
+OCR-02,image,OCR-02_handwritten_prescription.png,medication_2.instruction,once daily in morning,See extracted_text,True,MATCH,normalized_instruction_presence,Tablet/capsule count wording is ignored; timing/frequency words are retained.
+OCR-02,image,OCR-02_handwritten_prescription.png,medication_3.name_strength,Atorvastatin 10 mg,See extracted_text,True,MATCH,normalized_medication_identity,Medicine name and strength checked together.
+OCR-02,image,OCR-02_handwritten_prescription.png,medication_3.instruction,once daily at night,See extracted_text,True,MATCH,normalized_instruction_presence,Tablet/capsule count wording is ignored; timing/frequency words are retained.
+OCR-02,image,OCR-02_handwritten_prescription.png,medication_4.name_strength,Pantoprazole 40 mg,See extracted_text,True,MATCH,normalized_medication_identity,Medicine name and strength checked together.
+OCR-02,image,OCR-02_handwritten_prescription.png,medication_4.instruction,before breakfast,See extracted_text,True,MATCH,normalized_instruction_presence,Tablet/capsule count wording is ignored; timing/frequency words are retained.
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,patient_name,Kiran Rao,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,patient_id,P20002,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,age_sex,46 years / Male,See extracted_text,False,MISMATCH,normalized_text_presence,
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,date,2026-12-08,See extracted_text,False,MISMATCH,normalized_text_presence,
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,bp,128/82 mmHg,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,weight,72 kg,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,diagnosis,Type 2 diabetes mellitus; hypertension,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,medication_1.name_strength,Metformin 500 mg,See extracted_text,True,MATCH,normalized_medication_identity,Medicine name and strength checked together.
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,medication_1.instruction,twice daily after meals,See extracted_text,True,MATCH,normalized_instruction_presence,Tablet/capsule count wording is ignored; timing/frequency words are retained.
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,medication_2.name_strength,Amlodipine 5 mg,See extracted_text,True,MATCH,normalized_medication_identity,Medicine name and strength checked together.
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,medication_2.instruction,once daily in morning,See extracted_text,True,MATCH,normalized_instruction_presence,Tablet/capsule count wording is ignored; timing/frequency words are retained.
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,medication_3.name_strength,Atorvastatin 10 mg,See extracted_text,True,MATCH,normalized_medication_identity,Medicine name and strength checked together.
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,medication_3.instruction,once daily at night,See extracted_text,True,MATCH,normalized_instruction_presence,Tablet/capsule count wording is ignored; timing/frequency words are retained.
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,medication_4.name_strength,Pantoprazole 40 mg,See extracted_text,True,MATCH,normalized_medication_identity,Medicine name and strength checked together.
+OCR-02,pdf,OCR-02_handwritten_prescription.pdf,medication_4.instruction,before breakfast,See extracted_text,True,MATCH,normalized_instruction_presence,Tablet/capsule count wording is ignored; timing/frequency words are retained.
+OCR-03,image,OCR-03_opd_assessment_form.png,patient_name,Farah Khan,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,image,OCR-03_opd_assessment_form.png,patient_id,P20003,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,image,OCR-03_opd_assessment_form.png,age,29,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,image,OCR-03_opd_assessment_form.png,sex,Female,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,image,OCR-03_opd_assessment_form.png,blood_group,B+,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,image,OCR-03_opd_assessment_form.png,complaint,Intermittent abdominal discomfort for 3 days,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,image,OCR-03_opd_assessment_form.png,duration,3 days,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,image,OCR-03_opd_assessment_form.png,past_history,No known chronic illness reported,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,image,OCR-03_opd_assessment_form.png,allergies,Not documented,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,image,OCR-03_opd_assessment_form.png,bp,116/74 mmHg,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,image,OCR-03_opd_assessment_form.png,pulse,80/min,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,image,OCR-03_opd_assessment_form.png,temperature,36.9 C,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,image,OCR-03_opd_assessment_form.png,spo2,99%,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,image,OCR-03_opd_assessment_form.png,assessment,Abdominal pain — cause to be evaluated,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,patient_name,Farah Khan,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,patient_id,P20003,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,age,29,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,sex,Female,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,blood_group,B+,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,complaint,Intermittent abdominal discomfort for 3 days,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,duration,3 days,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,past_history,No known chronic illness reported,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,allergies,Not documented,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,bp,116/74 mmHg,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,pulse,80/min,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,temperature,36.9 C,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,spo2,99%,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-03,pdf,OCR-03_opd_assessment_form.pdf,assessment,Abdominal pain — cause to be evaluated,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-04,image,OCR-04_laboratory_report.png,patient_name,Dev Malhotra,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-04,image,OCR-04_laboratory_report.png,patient_id,P20004,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-04,image,OCR-04_laboratory_report.png,age_sex,55 / Male,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-04,image,OCR-04_laboratory_report.png,test_1_name,Fasting plasma glucose,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_1_result,148,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_1_unit,mg/dL,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_1_reference_range,70–99,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_2_name,HbA1c,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_2_result,7.4,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_2_unit,%,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_2_reference_range,Below 5.7,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_3_name,Total cholesterol,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_3_result,198,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_3_unit,mg/dL,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_3_reference_range,Below 200,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_4_name,Creatinine,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_4_result,1.0,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_4_unit,mg/dL,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_4_reference_range,0.7–1.3,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_5_name,Hemoglobin,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_5_result,13.8,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_5_unit,g/dL,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_5_reference_range,13.0–17.0,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_6_name,TSH,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_6_result,2.6,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,image,OCR-04_laboratory_report.png,test_6_unit,mIU/L,See extracted_text,False,MISMATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established. Manually verify uppercase I versus lowercase l in mIU/L.
+OCR-04,image,OCR-04_laboratory_report.png,test_6_reference_range,0.4–4.0,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,patient_name,Dev Malhotra,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-04,pdf,OCR-04_laboratory_report.pdf,patient_id,P20004,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-04,pdf,OCR-04_laboratory_report.pdf,age_sex,55 / Male,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_1_name,Fasting plasma glucose,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_1_result,148,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_1_unit,mg/dL,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_1_reference_range,70–99,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_2_name,HbA1c,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_2_result,7.4,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_2_unit,%,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_2_reference_range,Below 5.7,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_3_name,Total cholesterol,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_3_result,198,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_3_unit,mg/dL,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_3_reference_range,Below 200,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_4_name,Creatinine,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_4_result,1.0,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_4_unit,mg/dL,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_4_reference_range,0.7–1.3,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_5_name,Hemoglobin,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_5_result,13.8,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_5_unit,g/dL,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_5_reference_range,13.0–17.0,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_6_name,TSH,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_6_result,2.6,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_6_unit,mIU/L,See extracted_text,False,MISMATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established. Manually verify uppercase I versus lowercase l in mIU/L.
+OCR-04,pdf,OCR-04_laboratory_report.pdf,test_6_reference_range,0.4–4.0,See extracted_text,True,MATCH,normalized_lab_component_presence,Individual text presence only; correct test-row association is not established.
+OCR-05,image,OCR-05_opd_checklist.png,patient_name,Leela Joseph,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-05,image,OCR-05_opd_checklist.png,patient_id,P20005,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-05,image,OCR-05_opd_checklist.png,age_sex,63 / Female,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-05,image,OCR-05_opd_checklist.png,notes,Medication reconciliation pending. Clinician must complete review.,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-05,image,OCR-05_opd_checklist.png,checklist.identity_confirmed,true,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.
+OCR-05,image,OCR-05_opd_checklist.png,checklist.previous_records_available,true,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.
+OCR-05,image,OCR-05_opd_checklist.png,checklist.medication_list_reviewed,false,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.
+OCR-05,image,OCR-05_opd_checklist.png,checklist.allergy_status_recorded,true,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.
+OCR-05,image,OCR-05_opd_checklist.png,checklist.vital_signs_measured,true,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.
+OCR-05,image,OCR-05_opd_checklist.png,checklist.emergency_red_flags_identified,false,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.
+OCR-05,image,OCR-05_opd_checklist.png,checklist.consent_for_document_upload,true,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.
+OCR-05,image,OCR-05_opd_checklist.png,checklist.clinician_review_completed,false,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.
+OCR-05,pdf,OCR-05_opd_checklist.pdf,patient_name,Leela Joseph,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-05,pdf,OCR-05_opd_checklist.pdf,patient_id,P20005,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-05,pdf,OCR-05_opd_checklist.pdf,age_sex,63 / Female,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-05,pdf,OCR-05_opd_checklist.pdf,notes,Medication reconciliation pending. Clinician must complete review.,See extracted_text,True,MATCH,normalized_text_presence,
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.identity_confirmed,true,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.previous_records_available,true,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.medication_list_reviewed,false,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.allergy_status_recorded,true,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.vital_signs_measured,true,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.emergency_red_flags_identified,false,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.consent_for_document_upload,true,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.
+OCR-05,pdf,OCR-05_opd_checklist.pdf,checklist.clinician_review_completed,false,NOT EVALUATED,,NEEDS_VISUAL_VERIFICATION,visual_checkbox_verification,OCR reading order is insufficient to associate checkbox state with its label. Inspect source image/PDF visually.

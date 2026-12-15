@@ -1,0 +1,1187 @@
+{
+  "title": "MedQueue AI OPD Clinical Triage ML Evaluation Report",
+  "generated_at": "2026-11-29T12:00:47.493778+00:00",
+  "dataset": "triagegeist",
+  "train_samples": 24500,
+  "val_samples": 5250,
+  "test_samples": 5250,
+  "split_strategy": "stratified 70/15/15 train/validation/test",
+  "champion_selection_metric": "validation selection score = 0.5*macro_f1 + 0.5*combined acuity 1-2 recall (test metrics reported separately)",
+  "champion_model": "model_b_xgboost",
+  "target_leakage_safeguards": [
+    "disposition",
+    "ed_los_hours"
+  ],
+  "models": [
+    {
+      "model_name": "model_a_logistic_regression",
+      "model_family": "Logistic Regression",
+      "feature_set": "Model A (Current Only)",
+      "training_duration_sec": 4.62,
+      "macro_f1": 0.8025,
+      "balanced_accuracy": 0.8233,
+      "accuracy": 0.7802,
+      "per_class_f1": {
+        "Acuity_1": 0.8938053097345132,
+        "Acuity_2": 0.9454962707974757,
+        "Acuity_3": 0.8322038492816481,
+        "Acuity_4": 0.6491531282405807,
+        "Acuity_5": 0.6918165989553106
+      },
+      "per_class_recall": {
+        "Acuity_1": 0.9528301886792453,
+        "Acuity_2": 0.9289740698985344,
+        "Acuity_3": 0.8074697527617044,
+        "Acuity_4": 0.6218543046357616,
+        "Acuity_5": 0.8054054054054054
+      },
+      "high_urgency_recall_acuity_1_2": 0.9773,
+      "acuity_1_recall": 0.9528,
+      "acuity_2_recall": 0.929,
+      "high_urgency_undertriage_count_acuity_1_2_to_3_5": 25,
+      "high_urgency_undertriage_rate_acuity_1_2_to_3_5": 0.0227,
+      "confusion_matrix": [
+        [
+          202,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          38,
+          824,
+          25,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          1535,
+          303,
+          41
+        ],
+        [
+          0,
+          0,
+          225,
+          939,
+          346
+        ],
+        [
+          0,
+          0,
+          3,
+          141,
+          596
+        ]
+      ],
+      "holdout_test": {
+        "macro_f1": 0.8083,
+        "balanced_accuracy": 0.8289,
+        "accuracy": 0.7836,
+        "high_urgency_recall_acuity_1_2": 0.9836,
+        "per_class_recall": {
+          "Acuity_1": 0.9764150943396226,
+          "Acuity_2": 0.9447576099210823,
+          "Acuity_3": 0.8095739084692267,
+          "Acuity_4": 0.628476821192053,
+          "Acuity_5": 0.7851351351351351
+        },
+        "confusion_matrix": [
+          [
+            207,
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            31,
+            838,
+            17,
+            1,
+            0
+          ],
+          [
+            0,
+            36,
+            1539,
+            289,
+            37
+          ],
+          [
+            0,
+            0,
+            214,
+            949,
+            347
+          ],
+          [
+            0,
+            0,
+            4,
+            155,
+            581
+          ]
+        ]
+      },
+      "artifact_file": "model_a_logistic_regression.joblib",
+      "validation_selection_score": 0.8899
+    },
+    {
+      "model_name": "model_a_random_forest",
+      "model_family": "Random Forest",
+      "feature_set": "Model A (Current Only)",
+      "training_duration_sec": 1.41,
+      "macro_f1": 0.841,
+      "balanced_accuracy": 0.8544,
+      "accuracy": 0.8173,
+      "per_class_f1": {
+        "Acuity_1": 0.9433962264150944,
+        "Acuity_2": 0.9632144878324844,
+        "Acuity_3": 0.8608603292618162,
+        "Acuity_4": 0.6934852260590958,
+        "Acuity_5": 0.7439446366782007
+      },
+      "per_class_recall": {
+        "Acuity_1": 0.9433962264150944,
+        "Acuity_2": 0.9594137542277339,
+        "Acuity_3": 0.8527091004734351,
+        "Acuity_4": 0.6450331125827815,
+        "Acuity_5": 0.8716216216216216
+      },
+      "high_urgency_recall_acuity_1_2": 0.9782,
+      "acuity_1_recall": 0.9434,
+      "acuity_2_recall": 0.9594,
+      "high_urgency_undertriage_count_acuity_1_2_to_3_5": 24,
+      "high_urgency_undertriage_rate_acuity_1_2_to_3_5": 0.0218,
+      "confusion_matrix": [
+        [
+          200,
+          12,
+          0,
+          0,
+          0
+        ],
+        [
+          12,
+          851,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          17,
+          1621,
+          237,
+          26
+        ],
+        [
+          0,
+          0,
+          213,
+          974,
+          323
+        ],
+        [
+          0,
+          0,
+          7,
+          88,
+          645
+        ]
+      ],
+      "holdout_test": {
+        "macro_f1": 0.838,
+        "balanced_accuracy": 0.8518,
+        "accuracy": 0.8156,
+        "high_urgency_recall_acuity_1_2": 0.9782,
+        "per_class_recall": {
+          "Acuity_1": 0.9386792452830188,
+          "Acuity_2": 0.9571589627959414,
+          "Acuity_3": 0.8427143608627038,
+          "Acuity_4": 0.6582781456953642,
+          "Acuity_5": 0.8621621621621621
+        },
+        "confusion_matrix": [
+          [
+            199,
+            13,
+            0,
+            0,
+            0
+          ],
+          [
+            14,
+            849,
+            24,
+            0,
+            0
+          ],
+          [
+            0,
+            28,
+            1602,
+            240,
+            31
+          ],
+          [
+            0,
+            0,
+            200,
+            994,
+            316
+          ],
+          [
+            0,
+            0,
+            10,
+            92,
+            638
+          ]
+        ]
+      },
+      "artifact_file": "model_a_random_forest.joblib",
+      "validation_selection_score": 0.9096
+    },
+    {
+      "model_name": "model_a_mlp",
+      "model_family": "Multilayer Perceptron (MLP)",
+      "feature_set": "Model A (Current Only)",
+      "training_duration_sec": 1.85,
+      "macro_f1": 0.8268,
+      "balanced_accuracy": 0.8291,
+      "accuracy": 0.8086,
+      "per_class_f1": {
+        "Acuity_1": 0.910411622276029,
+        "Acuity_2": 0.9575070821529745,
+        "Acuity_3": 0.8585725572820648,
+        "Acuity_4": 0.6879944960440316,
+        "Acuity_5": 0.7194066749072929
+      },
+      "per_class_recall": {
+        "Acuity_1": 0.8867924528301887,
+        "Acuity_2": 0.9526493799323562,
+        "Acuity_3": 0.8574434508153603,
+        "Acuity_4": 0.6622516556291391,
+        "Acuity_5": 0.7864864864864864
+      },
+      "high_urgency_recall_acuity_1_2": 0.9736,
+      "acuity_1_recall": 0.8868,
+      "acuity_2_recall": 0.9526,
+      "high_urgency_undertriage_count_acuity_1_2_to_3_5": 29,
+      "high_urgency_undertriage_rate_acuity_1_2_to_3_5": 0.0264,
+      "confusion_matrix": [
+        [
+          188,
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          13,
+          845,
+          29,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1630,
+          241,
+          21
+        ],
+        [
+          0,
+          0,
+          235,
+          1000,
+          275
+        ],
+        [
+          0,
+          0,
+          2,
+          156,
+          582
+        ]
+      ],
+      "holdout_test": {
+        "macro_f1": 0.8339,
+        "balanced_accuracy": 0.8362,
+        "accuracy": 0.8131,
+        "high_urgency_recall_acuity_1_2": 0.9745,
+        "per_class_recall": {
+          "Acuity_1": 0.9150943396226415,
+          "Acuity_2": 0.9594137542277339,
+          "Acuity_3": 0.857969489742241,
+          "Acuity_4": 0.6768211920529801,
+          "Acuity_5": 0.7716216216216216
+        },
+        "confusion_matrix": [
+          [
+            194,
+            18,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            851,
+            27,
+            1,
+            0
+          ],
+          [
+            0,
+            26,
+            1631,
+            226,
+            18
+          ],
+          [
+            0,
+            0,
+            223,
+            1022,
+            265
+          ],
+          [
+            0,
+            0,
+            6,
+            163,
+            571
+          ]
+        ]
+      },
+      "artifact_file": "model_a_mlp.joblib",
+      "validation_selection_score": 0.9002
+    },
+    {
+      "model_name": "model_a_xgboost",
+      "model_family": "XGBoost",
+      "feature_set": "Model A (Current Only)",
+      "training_duration_sec": 1.37,
+      "macro_f1": 0.8606,
+      "balanced_accuracy": 0.8582,
+      "accuracy": 0.841,
+      "per_class_f1": {
+        "Acuity_1": 0.9516908212560387,
+        "Acuity_2": 0.969971671388102,
+        "Acuity_3": 0.877341070957531,
+        "Acuity_4": 0.7464273845131273,
+        "Acuity_5": 0.757396449704142
+      },
+      "per_class_recall": {
+        "Acuity_1": 0.9292452830188679,
+        "Acuity_2": 0.9650507328072153,
+        "Acuity_3": 0.8748027354024198,
+        "Acuity_4": 0.7437086092715232,
+        "Acuity_5": 0.7783783783783784
+      },
+      "high_urgency_recall_acuity_1_2": 0.9763,
+      "acuity_1_recall": 0.9292,
+      "acuity_2_recall": 0.9651,
+      "high_urgency_undertriage_count_acuity_1_2_to_3_5": 26,
+      "high_urgency_undertriage_rate_acuity_1_2_to_3_5": 0.0237,
+      "confusion_matrix": [
+        [
+          197,
+          15,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          856,
+          26,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          1663,
+          218,
+          13
+        ],
+        [
+          0,
+          0,
+          195,
+          1123,
+          192
+        ],
+        [
+          0,
+          0,
+          6,
+          158,
+          576
+        ]
+      ],
+      "holdout_test": {
+        "macro_f1": 0.859,
+        "balanced_accuracy": 0.8566,
+        "accuracy": 0.8379,
+        "high_urgency_recall_acuity_1_2": 0.9736,
+        "per_class_recall": {
+          "Acuity_1": 0.9433962264150944,
+          "Acuity_2": 0.9605411499436303,
+          "Acuity_3": 0.8658600736454498,
+          "Acuity_4": 0.7549668874172185,
+          "Acuity_5": 0.7581081081081081
+        },
+        "confusion_matrix": [
+          [
+            200,
+            12,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            852,
+            29,
+            0,
+            0
+          ],
+          [
+            0,
+            13,
+            1646,
+            228,
+            14
+          ],
+          [
+            0,
+            0,
+            196,
+            1140,
+            174
+          ],
+          [
+            0,
+            0,
+            7,
+            172,
+            561
+          ]
+        ]
+      },
+      "artifact_file": "model_a_xgboost.joblib",
+      "validation_selection_score": 0.9184
+    },
+    {
+      "model_name": "model_a_adaboost",
+      "model_family": "AdaBoost",
+      "feature_set": "Model A (Current Only)",
+      "training_duration_sec": 2.63,
+      "macro_f1": 0.4486,
+      "balanced_accuracy": 0.491,
+      "accuracy": 0.6554,
+      "per_class_f1": {
+        "Acuity_1": 0.0,
+        "Acuity_2": 0.8165680473372781,
+        "Acuity_3": 0.7596017069701281,
+        "Acuity_4": 0.648596321393998,
+        "Acuity_5": 0.018158236057068743
+      },
+      "per_class_recall": {
+        "Acuity_1": 0.0,
+        "Acuity_2": 0.8556933483652762,
+        "Acuity_3": 0.7022619673855865,
+        "Acuity_4": 0.8874172185430463,
+        "Acuity_5": 0.00945945945945946
+      },
+      "high_urgency_recall_acuity_1_2": 0.8935,
+      "acuity_1_recall": 0.0,
+      "acuity_2_recall": 0.8557,
+      "high_urgency_undertriage_count_acuity_1_2_to_3_5": 117,
+      "high_urgency_undertriage_rate_acuity_1_2_to_3_5": 0.1065,
+      "confusion_matrix": [
+        [
+          0,
+          212,
+          0,
+          0,
+          0
+        ],
+        [
+          11,
+          759,
+          116,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1335,
+          549,
+          16
+        ],
+        [
+          0,
+          0,
+          162,
+          1340,
+          8
+        ],
+        [
+          0,
+          0,
+          1,
+          732,
+          7
+        ]
+      ],
+      "holdout_test": {
+        "macro_f1": 0.4534,
+        "balanced_accuracy": 0.4971,
+        "accuracy": 0.6636,
+        "high_urgency_recall_acuity_1_2": 0.8917,
+        "per_class_recall": {
+          "Acuity_1": 0.0,
+          "Acuity_2": 0.8613303269447576,
+          "Acuity_3": 0.70541820094687,
+          "Acuity_4": 0.9079470198675497,
+          "Acuity_5": 0.010810810810810811
+        },
+        "confusion_matrix": [
+          [
+            0,
+            212,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            764,
+            118,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            1341,
+            539,
+            16
+          ],
+          [
+            0,
+            0,
+            132,
+            1371,
+            7
+          ],
+          [
+            0,
+            0,
+            1,
+            731,
+            8
+          ]
+        ]
+      },
+      "artifact_file": "model_a_adaboost.joblib",
+      "validation_selection_score": 0.671
+    },
+    {
+      "model_name": "model_b_logistic_regression",
+      "model_family": "Logistic Regression",
+      "feature_set": "Model B (History-Aware)",
+      "training_duration_sec": 9.28,
+      "macro_f1": 0.8248,
+      "balanced_accuracy": 0.8417,
+      "accuracy": 0.8046,
+      "per_class_f1": {
+        "Acuity_1": 0.9054054054054054,
+        "Acuity_2": 0.9532497149372862,
+        "Acuity_3": 0.8502572434335229,
+        "Acuity_4": 0.6862210095497954,
+        "Acuity_5": 0.7286821705426356
+      },
+      "per_class_recall": {
+        "Acuity_1": 0.9481132075471698,
+        "Acuity_2": 0.9425028184892897,
+        "Acuity_3": 0.8258811152025249,
+        "Acuity_4": 0.6662251655629139,
+        "Acuity_5": 0.8256756756756757
+      },
+      "high_urgency_recall_acuity_1_2": 0.9818,
+      "acuity_1_recall": 0.9481,
+      "acuity_2_recall": 0.9425,
+      "high_urgency_undertriage_count_acuity_1_2_to_3_5": 20,
+      "high_urgency_undertriage_rate_acuity_1_2_to_3_5": 0.0182,
+      "confusion_matrix": [
+        [
+          201,
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          31,
+          836,
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          1570,
+          290,
+          21
+        ],
+        [
+          0,
+          0,
+          199,
+          1006,
+          305
+        ],
+        [
+          0,
+          0,
+          3,
+          126,
+          611
+        ]
+      ],
+      "holdout_test": {
+        "macro_f1": 0.8192,
+        "balanced_accuracy": 0.8378,
+        "accuracy": 0.796,
+        "high_urgency_recall_acuity_1_2": 0.9845,
+        "per_class_recall": {
+          "Acuity_1": 0.9811320754716981,
+          "Acuity_2": 0.9492671927846674,
+          "Acuity_3": 0.8264071541294056,
+          "Acuity_4": 0.6470198675496689,
+          "Acuity_5": 0.7851351351351351
+        },
+        "confusion_matrix": [
+          [
+            208,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            28,
+            842,
+            16,
+            1,
+            0
+          ],
+          [
+            0,
+            28,
+            1571,
+            272,
+            30
+          ],
+          [
+            0,
+            0,
+            200,
+            977,
+            333
+          ],
+          [
+            0,
+            0,
+            0,
+            159,
+            581
+          ]
+        ]
+      },
+      "artifact_file": "model_b_logistic_regression.joblib",
+      "validation_selection_score": 0.9033
+    },
+    {
+      "model_name": "model_b_random_forest",
+      "model_family": "Random Forest",
+      "feature_set": "Model B (History-Aware)",
+      "training_duration_sec": 2.28,
+      "macro_f1": 0.8539,
+      "balanced_accuracy": 0.8597,
+      "accuracy": 0.8343,
+      "per_class_f1": {
+        "Acuity_1": 0.9420289855072463,
+        "Acuity_2": 0.9656338028169014,
+        "Acuity_3": 0.8764877016662259,
+        "Acuity_4": 0.7244258872651357,
+        "Acuity_5": 0.7608695652173914
+      },
+      "per_class_recall": {
+        "Acuity_1": 0.9198113207547169,
+        "Acuity_2": 0.9661781285231116,
+        "Acuity_3": 0.8716465018411362,
+        "Acuity_4": 0.6894039735099338,
+        "Acuity_5": 0.8513513513513513
+      },
+      "high_urgency_recall_acuity_1_2": 0.9791,
+      "acuity_1_recall": 0.9198,
+      "acuity_2_recall": 0.9662,
+      "high_urgency_undertriage_count_acuity_1_2_to_3_5": 23,
+      "high_urgency_undertriage_rate_acuity_1_2_to_3_5": 0.0209,
+      "confusion_matrix": [
+        [
+          195,
+          17,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          857,
+          23,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          1657,
+          216,
+          14
+        ],
+        [
+          0,
+          0,
+          197,
+          1041,
+          272
+        ],
+        [
+          0,
+          0,
+          3,
+          107,
+          630
+        ]
+      ],
+      "holdout_test": {
+        "macro_f1": 0.8493,
+        "balanced_accuracy": 0.8544,
+        "accuracy": 0.8282,
+        "high_urgency_recall_acuity_1_2": 0.9791,
+        "per_class_recall": {
+          "Acuity_1": 0.9198113207547169,
+          "Acuity_2": 0.9650507328072153,
+          "Acuity_3": 0.8558653340347185,
+          "Acuity_4": 0.6973509933774834,
+          "Acuity_5": 0.8337837837837838
+        },
+        "confusion_matrix": [
+          [
+            195,
+            17,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            856,
+            23,
+            0,
+            0
+          ],
+          [
+            0,
+            21,
+            1627,
+            235,
+            18
+          ],
+          [
+            0,
+            0,
+            203,
+            1053,
+            254
+          ],
+          [
+            0,
+            0,
+            6,
+            117,
+            617
+          ]
+        ]
+      },
+      "artifact_file": "model_b_random_forest.joblib",
+      "validation_selection_score": 0.9165
+    },
+    {
+      "model_name": "model_b_mlp",
+      "model_family": "Multilayer Perceptron (MLP)",
+      "feature_set": "Model B (History-Aware)",
+      "training_duration_sec": 2.52,
+      "macro_f1": 0.8333,
+      "balanced_accuracy": 0.8253,
+      "accuracy": 0.8173,
+      "per_class_f1": {
+        "Acuity_1": 0.914004914004914,
+        "Acuity_2": 0.9572553430821147,
+        "Acuity_3": 0.8601568839599676,
+        "Acuity_4": 0.7257861635220125,
+        "Acuity_5": 0.7093184979137691
+      },
+      "per_class_recall": {
+        "Acuity_1": 0.8773584905660378,
+        "Acuity_2": 0.9594137542277339,
+        "Acuity_3": 0.8364018937401367,
+        "Acuity_4": 0.7642384105960265,
+        "Acuity_5": 0.6891891891891891
+      },
+      "high_urgency_recall_acuity_1_2": 0.9754,
+      "acuity_1_recall": 0.8774,
+      "acuity_2_recall": 0.9594,
+      "high_urgency_undertriage_count_acuity_1_2_to_3_5": 27,
+      "high_urgency_undertriage_rate_acuity_1_2_to_3_5": 0.0246,
+      "confusion_matrix": [
+        [
+          186,
+          26,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          851,
+          27,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          1590,
+          288,
+          9
+        ],
+        [
+          0,
+          0,
+          177,
+          1154,
+          179
+        ],
+        [
+          0,
+          0,
+          2,
+          228,
+          510
+        ]
+      ],
+      "holdout_test": {
+        "macro_f1": 0.8389,
+        "balanced_accuracy": 0.8294,
+        "accuracy": 0.8219,
+        "high_urgency_recall_acuity_1_2": 0.9845,
+        "per_class_recall": {
+          "Acuity_1": 0.8867924528301887,
+          "Acuity_2": 0.9763246899661782,
+          "Acuity_3": 0.8406102051551815,
+          "Acuity_4": 0.7728476821192053,
+          "Acuity_5": 0.6702702702702703
+        },
+        "confusion_matrix": [
+          [
+            188,
+            24,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            866,
+            17,
+            0,
+            0
+          ],
+          [
+            0,
+            18,
+            1598,
+            274,
+            11
+          ],
+          [
+            0,
+            0,
+            180,
+            1167,
+            163
+          ],
+          [
+            0,
+            0,
+            0,
+            244,
+            496
+          ]
+        ]
+      },
+      "artifact_file": "model_b_mlp.joblib",
+      "validation_selection_score": 0.9043
+    },
+    {
+      "model_name": "model_b_xgboost",
+      "model_family": "XGBoost",
+      "feature_set": "Model B (History-Aware)",
+      "training_duration_sec": 1.8,
+      "macro_f1": 0.8731,
+      "balanced_accuracy": 0.8699,
+      "accuracy": 0.8558,
+      "per_class_f1": {
+        "Acuity_1": 0.9491525423728814,
+        "Acuity_2": 0.9717194570135747,
+        "Acuity_3": 0.886832363828662,
+        "Acuity_4": 0.771108179419525,
+        "Acuity_5": 0.7867109634551495
+      },
+      "per_class_recall": {
+        "Acuity_1": 0.9245283018867925,
+        "Acuity_2": 0.9684329199549042,
+        "Acuity_3": 0.882167280378748,
+        "Acuity_4": 0.7741721854304636,
+        "Acuity_5": 0.8
+      },
+      "high_urgency_recall_acuity_1_2": 0.9791,
+      "acuity_1_recall": 0.9245,
+      "acuity_2_recall": 0.9684,
+      "high_urgency_undertriage_count_acuity_1_2_to_3_5": 23,
+      "high_urgency_undertriage_rate_acuity_1_2_to_3_5": 0.0209,
+      "confusion_matrix": [
+        [
+          196,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          859,
+          23,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          1677,
+          208,
+          10
+        ],
+        [
+          0,
+          0,
+          178,
+          1169,
+          163
+        ],
+        [
+          0,
+          0,
+          3,
+          145,
+          592
+        ]
+      ],
+      "holdout_test": {
+        "macro_f1": 0.8681,
+        "balanced_accuracy": 0.8643,
+        "accuracy": 0.8495,
+        "high_urgency_recall_acuity_1_2": 0.9754,
+        "per_class_recall": {
+          "Acuity_1": 0.9386792452830188,
+          "Acuity_2": 0.963923337091319,
+          "Acuity_3": 0.8748027354024198,
+          "Acuity_4": 0.7794701986754967,
+          "Acuity_5": 0.7648648648648648
+        },
+        "confusion_matrix": [
+          [
+            199,
+            13,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            855,
+            27,
+            0,
+            0
+          ],
+          [
+            0,
+            13,
+            1663,
+            214,
+            11
+          ],
+          [
+            0,
+            0,
+            177,
+            1177,
+            156
+          ],
+          [
+            0,
+            0,
+            5,
+            169,
+            566
+          ]
+        ]
+      },
+      "artifact_file": "model_b_xgboost.joblib",
+      "validation_selection_score": 0.9261
+    },
+    {
+      "model_name": "model_b_adaboost",
+      "model_family": "AdaBoost",
+      "feature_set": "Model B (History-Aware)",
+      "training_duration_sec": 3.44,
+      "macro_f1": 0.4486,
+      "balanced_accuracy": 0.491,
+      "accuracy": 0.6554,
+      "per_class_f1": {
+        "Acuity_1": 0.0,
+        "Acuity_2": 0.8165680473372781,
+        "Acuity_3": 0.7596017069701281,
+        "Acuity_4": 0.648596321393998,
+        "Acuity_5": 0.018158236057068743
+      },
+      "per_class_recall": {
+        "Acuity_1": 0.0,
+        "Acuity_2": 0.8556933483652762,
+        "Acuity_3": 0.7022619673855865,
+        "Acuity_4": 0.8874172185430463,
+        "Acuity_5": 0.00945945945945946
+      },
+      "high_urgency_recall_acuity_1_2": 0.8935,
+      "acuity_1_recall": 0.0,
+      "acuity_2_recall": 0.8557,
+      "high_urgency_undertriage_count_acuity_1_2_to_3_5": 117,
+      "high_urgency_undertriage_rate_acuity_1_2_to_3_5": 0.1065,
+      "confusion_matrix": [
+        [
+          0,
+          212,
+          0,
+          0,
+          0
+        ],
+        [
+          11,
+          759,
+          116,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1335,
+          549,
+          16
+        ],
+        [
+          0,
+          0,
+          162,
+          1340,
+          8
+        ],
+        [
+          0,
+          0,
+          1,
+          732,
+          7
+        ]
+      ],
+      "holdout_test": {
+        "macro_f1": 0.4534,
+        "balanced_accuracy": 0.4971,
+        "accuracy": 0.6636,
+        "high_urgency_recall_acuity_1_2": 0.8917,
+        "per_class_recall": {
+          "Acuity_1": 0.0,
+          "Acuity_2": 0.8613303269447576,
+          "Acuity_3": 0.70541820094687,
+          "Acuity_4": 0.9079470198675497,
+          "Acuity_5": 0.010810810810810811
+        },
+        "confusion_matrix": [
+          [
+            0,
+            212,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            764,
+            118,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            1341,
+            539,
+            16
+          ],
+          [
+            0,
+            0,
+            132,
+            1371,
+            7
+          ],
+          [
+            0,
+            0,
+            1,
+            731,
+            8
+          ]
+        ]
+      },
+      "artifact_file": "model_b_adaboost.joblib",
+      "validation_selection_score": 0.671
+    }
+  ]
+}

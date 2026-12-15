@@ -1,0 +1,31 @@
+Algorithm,Metric,Model A,Model B
+LR,Accuracy,78.36,79.6
+RF,Accuracy,81.56,82.82
+MLP,Accuracy,81.31,82.19
+XGBoost,Accuracy,83.79,84.95
+AdaBoost,Accuracy,66.36,66.36
+LR,Macro Precision,79.47,80.65
+RF,Macro Precision,83.16,84.74
+MLP,Macro Precision,83.36,85.12
+XGBoost,Macro Precision,86.16,87.22
+AdaBoost,Macro Precision,47.96,47.96
+LR,Macro Recall,82.89,83.78
+RF,Macro Recall,85.18,85.44
+MLP,Macro Recall,83.62,82.94
+XGBoost,Macro Recall,85.66,86.43
+AdaBoost,Macro Recall,49.71,49.71
+LR,Macro F1,80.83,81.92
+RF,Macro F1,83.8,84.93
+MLP,Macro F1,83.39,83.89
+XGBoost,Macro F1,85.9,86.81
+AdaBoost,Macro F1,45.34,45.34
+LR,High Urgency Recall,98.36,98.45
+RF,High Urgency Recall,97.82,97.91
+MLP,High Urgency Recall,97.45,98.45
+XGBoost,High Urgency Recall,97.36,97.54
+AdaBoost,High Urgency Recall,89.17,89.17
+LR,High Urgency Undertriage,1.64,1.55
+RF,High Urgency Undertriage,2.18,2.09
+MLP,High Urgency Undertriage,2.55,1.55
+XGBoost,High Urgency Undertriage,2.64,2.46
+AdaBoost,High Urgency Undertriage,10.83,10.83

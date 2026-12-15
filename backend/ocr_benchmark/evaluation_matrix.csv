@@ -1,0 +1,6 @@
+Sample ID,Document type,Main evaluation
+OCR-01,Printed prescription,Printed text accuracy
+OCR-02,Handwritten prescription,"Medicine names, strengths, dosage and frequency"
+OCR-03,OPD assessment form,Patient fields and clinical notes
+OCR-04,Laboratory report,"Test names and values, units and reference ranges"
+OCR-05,OPD checklist,Checkbox recognition and completeness of fields

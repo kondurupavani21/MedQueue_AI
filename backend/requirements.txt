@@ -1,0 +1,34 @@
+# MedQueue AI FastAPI Backend Dependencies
+fastapi>=0.110.0,<1.0.0
+uvicorn[standard]>=0.28.0,<1.0.0
+pydantic>=2.6.0,<3.0.0
+pydantic-settings>=2.2.0,<3.0.0
+sqlalchemy>=2.0.28,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+python-multipart>=0.0.9
+email-validator>=2.1.0
+passlib[bcrypt]>=1.7.4
+bcrypt>=4.0.1
+pyjwt>=2.8.0
+pypdf>=5.0.0
+pytesseract>=0.3.10
+Pillow>=10.0.0
+pymongo>=4.0.0
+mongomock>=4.1.0
+
+# Machine Learning Stack (required by app/ml/ pipeline and inference)
+scikit-learn==1.8.0
+numpy>=1.26.0
+pandas>=2.0.0
+joblib>=1.3.0
+
+# Testing Dependencies
+pytest>=9.0.0
+pytest-asyncio>=0.21.0
+httpx>=0.27.0
+
+# Comparative boosting model
+xgboost>=2.0.0,<4.0.0
+
+# Render scanned PDF pages for OCR
+PyMuPDF>=1.24.0,<2.0.0

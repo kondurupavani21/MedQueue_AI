@@ -1,0 +1,152 @@
+{
+  "title": "Stage 8 calibration audit",
+  "sample_rows": 20000,
+  "test_rows": 3000,
+  "notes": "Raw model probabilities; no calibration transform fitted. Same Stage6 split random_state=42 and 20k-row dataset subset. Brier is multiclass sum-of-squared probabilities averaged per sample. Confidence bins reflect max class probability vs correctness, not clinical risk.",
+  "models": {
+    "A XGB": {
+      "multiclass_log_loss": 0.3640915737273823,
+      "multiclass_brier_score": 0.21971627685925388,
+      "mean_max_probability": 0.8146732449531555,
+      "accuracy": 0.839,
+      "confidence_bins": [
+        {
+          "lower": 0.2,
+          "upper": 0.4,
+          "count": 5,
+          "mean_confidence": 0.37126678228378296,
+          "accuracy": 0.6
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "count": 482,
+          "mean_confidence": 0.5283353924751282,
+          "accuracy": 0.5269709543568465
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.8,
+          "count": 746,
+          "mean_confidence": 0.70009845495224,
+          "accuracy": 0.7466487935656837
+        },
+        {
+          "lower": 0.8,
+          "upper": 1.0,
+          "count": 1767,
+          "mean_confidence": 0.9424065947532654,
+          "accuracy": 0.9637804187889077
+        }
+      ]
+    },
+    "A RF": {
+      "multiclass_log_loss": 0.40438388392896013,
+      "multiclass_brier_score": 0.24336955379336375,
+      "mean_max_probability": 0.8082811434573122,
+      "accuracy": 0.8236666666666667,
+      "confidence_bins": [
+        {
+          "lower": 0.2,
+          "upper": 0.4,
+          "count": 6,
+          "mean_confidence": 0.38870983523674335,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "count": 474,
+          "mean_confidence": 0.5326744710022444,
+          "accuracy": 0.5379746835443038
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.8,
+          "count": 793,
+          "mean_confidence": 0.6996721547349201,
+          "accuracy": 0.7187894073139974
+        },
+        {
+          "lower": 0.8,
+          "upper": 1.0,
+          "count": 1727,
+          "mean_confidence": 0.9352538815290448,
+          "accuracy": 0.950781702374059
+        }
+      ]
+    },
+    "B XGB": {
+      "multiclass_log_loss": 0.3415376401637229,
+      "multiclass_brier_score": 0.20167594181000592,
+      "mean_max_probability": 0.817908525466919,
+      "accuracy": 0.855,
+      "confidence_bins": [
+        {
+          "lower": 0.2,
+          "upper": 0.4,
+          "count": 3,
+          "mean_confidence": 0.37026453018188477,
+          "accuracy": 0.3333333333333333
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "count": 477,
+          "mean_confidence": 0.5352649688720703,
+          "accuracy": 0.5639412997903563
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.8,
+          "count": 714,
+          "mean_confidence": 0.7021963000297546,
+          "accuracy": 0.7661064425770309
+        },
+        {
+          "lower": 0.8,
+          "upper": 1.0,
+          "count": 1806,
+          "mean_confidence": 0.9390504956245422,
+          "accuracy": 0.9678848283499446
+        }
+      ]
+    },
+    "B RF": {
+      "multiclass_log_loss": 0.38230165008705586,
+      "multiclass_brier_score": 0.2277689171487885,
+      "mean_max_probability": 0.8097111180100525,
+      "accuracy": 0.8393333333333334,
+      "confidence_bins": [
+        {
+          "lower": 0.2,
+          "upper": 0.4,
+          "count": 5,
+          "mean_confidence": 0.38520007199657413,
+          "accuracy": 0.4
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "count": 458,
+          "mean_confidence": 0.5368117925408958,
+          "accuracy": 0.5611353711790393
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.8,
+          "count": 810,
+          "mean_confidence": 0.7008619372215633,
+          "accuracy": 0.7506172839506173
+        },
+        {
+          "lower": 0.8,
+          "upper": 1.0,
+          "count": 1727,
+          "mean_confidence": 0.934365595562813,
+          "accuracy": 0.9559930515344528
+        }
+      ]
+    }
+  }
+}
